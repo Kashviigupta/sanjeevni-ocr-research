@@ -1,0 +1,13 @@
+# Downloaded datasets stay on your machine. Licences (e.g. CC BY-ND) and size
+# make them a bad fit for Git; the scripts + manifests reproduce them.
+mirage100/
+RxHandBD/
+RxHand Original/
+*.zip
+*.parquet
+# Local Python environments / outputs
+mirage_env/
+.venv/
+__pycache__/
+ocr_text/
+results_per_drug.csv
