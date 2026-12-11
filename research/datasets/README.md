@@ -9,7 +9,7 @@ notes needed to download and check them. Run the scripts from inside this folder
 |---|---|---|---|---|
 | MIRAGE-100 | Full-page simulated Indian prescriptions; one label per page: the list of medicines | 100 pages | CC BY-ND 4.0 | Indian test set |
 | RxHandBD | Cropped single handwritten words from Bangladeshi prescriptions, with text labels | 5,578 words (4,463 train / 1,115 test) | MIT | Fine-tuning and word-level test |
-| Doctor's Handwritten Prescription BD | Word crops, 78 medicine names, 60 images each | 4,680 words | ODbL (Kaggle); free for research use | Optional extra test set; not used yet |
+| Doctor's Handwritten Prescription BD | Word crops, 78 medicine names, 60 images each | 4,680 words | ODbL (Kaggle); free for research use | Second word-level source; closed 78-class test (no unseen slice) |
 
 ### MIRAGE-100
 - Source: huggingface.co/datasets/chaithanyakota/100-handwritten-medical-records

@@ -11,3 +11,4 @@ mirage_env/
 __pycache__/
 ocr_text/
 results_per_drug.csv
+PrescriptionBD/
