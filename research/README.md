@@ -51,9 +51,22 @@ Run every command below from the **repository root**.
 Tesseract default, Tesseract tuned (`--psm 7`, whitelist), PaddleOCR recogniser,
 TrOCR handwritten checkpoint off the shelf. One file per baseline.
 
-## Planned Stage 3 (fine-tuned models)
-CRNN + CTC, TrOCR-base fine-tuned; optional augmentation and preprocessing variants.
-Train on `train`, tune on `val`.
+## Stage 3: CRNN + CTC (`research/crnn/`)
+Needs PyTorch (install it from pytorch.org/get-started/locally, choosing the CUDA build; it is not in
+requirements.txt because the right build depends on your machine).
+```
+python -m research.crnn.train --name crnn_base                 # no augmentation
+python -m research.crnn.train --name crnn_aug --augment        # with augmentation
+```
+Trains on `train`, picks the best epoch on `val` (`--select unseen` picks on the unseen slice instead),
+never reads `test`. Writes `research/checkpoints/<name>_best.pt` and `<name>_log.csv` (git-ignored).
+Then score it like any other recogniser:
+```
+$env:CRNN_CHECKPOINT = "research/checkpoints/crnn_aug_best.pt"      # PowerShell
+python -m research.eval.run_baseline research.baselines.crnn_ctc --split val
+```
+Early in training the model may output only blanks (CER 1.0) for the first epochs; that is normal for CTC.
+Other planned Stage 3 models: TrOCR-base fine-tuned.
 
 ## Layout
 ```
