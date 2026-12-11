@@ -1,0 +1,4 @@
+pillow
+rapidfuzz
+numpy
+pytest
