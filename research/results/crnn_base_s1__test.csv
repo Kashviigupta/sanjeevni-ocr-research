@@ -1,0 +1,1116 @@
+image_id,model,split,slice,ref,pred,confidence,seconds
+P0001.jpg,crnn_base_s1,test,unseen,Nexcital,nexciru,0.7488,0.2172
+P0002.jpg,crnn_base_s1,test,unseen,Inderen,indorer,0.9833,0.0069
+P0003.jpg,crnn_base_s1,test,seen,Indever,inderen,0.8843,0.0068
+P0004.jpg,crnn_base_s1,test,unseen,Losita,lositat,0.8978,0.0066
+P0005.jpg,crnn_base_s1,test,seen,Rivotril,rivotril,0.9392,0.0067
+P0006.jpg,crnn_base_s1,test,seen,Asynta,asynta,0.9961,0.0063
+P0007.jpg,crnn_base_s1,test,seen,Napa,napa,0.9933,0.0085
+P0008.jpg,crnn_base_s1,test,unseen,Econate,econate,0.8728,0.0064
+P0009.jpg,crnn_base_s1,test,unseen,Exeptim,exeptino,0.8638,0.0063
+P0010.jpg,crnn_base_s1,test,seen,Napa,napa,0.9998,0.0064
+P0011.jpg,crnn_base_s1,test,seen,Kacin,kacin,0.9992,0.0063
+P0012.jpg,crnn_base_s1,test,unseen,Lubilay,lntilex,0.8636,0.0062
+P0013.jpg,crnn_base_s1,test,unseen,T-Cef,trcef,0.8389,0.0062
+P0014.jpg,crnn_base_s1,test,seen,Algin,algin,0.9259,0.0063
+P0015.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.8941,0.0064
+P0016.jpg,crnn_base_s1,test,seen,Escilex,eslilex,0.9247,0.0071
+P0017.jpg,crnn_base_s1,test,unseen,Traxy 500,traxyildov,0.7741,0.009
+P0018.jpg,crnn_base_s1,test,unseen,Setra,setrn,0.9299,0.0064
+P0019.jpg,crnn_base_s1,test,seen,HPR DS,ho ds,0.9847,0.0062
+P0020.jpg,crnn_base_s1,test,unseen,palpitation,palpiotion,0.955,0.0062
+P0021.jpg,crnn_base_s1,test,seen,Napa,coaitornha,0.8009,0.0092
+P0022.jpg,crnn_base_s1,test,seen,Kacin,oralactin,0.8868,0.0089
+P0023.jpg,crnn_base_s1,test,seen,Zimax,xie b,0.9085,0.0067
+P0024.jpg,crnn_base_s1,test,seen,Dexter,ziax,0.9927,0.0067
+P0025.jpg,crnn_base_s1,test,unseen,Panied,flaex,0.9976,0.007
+P0026.jpg,crnn_base_s1,test,unseen,Nimens,panicel,0.8713,0.0087
+P0027.jpg,crnn_base_s1,test,unseen,Elija,namers,0.9477,0.0086
+P0028.jpg,crnn_base_s1,test,seen,Comet,elisa,0.9638,0.0086
+P0029.jpg,crnn_base_s1,test,unseen,bengel,cmef,0.8678,0.0079
+P0030.jpg,crnn_base_s1,test,unseen,Relvis,engel,0.7514,0.0086
+P0031.jpg,crnn_base_s1,test,unseen,Medroxy,relvis,0.9855,0.0076
+P0032.jpg,crnn_base_s1,test,unseen,myosit,metrax,0.8657,0.0077
+P0033.jpg,crnn_base_s1,test,seen,Furocef,myosit,0.9554,0.0072
+P0034.jpg,crnn_base_s1,test,unseen,Torat,furocef,0.8885,0.0083
+P0035.jpg,crnn_base_s1,test,unseen,Dextal,toraf,0.9248,0.0082
+P0036.jpg,crnn_base_s1,test,seen,Thyrox,dexter,0.8161,0.0063
+P0037.jpg,crnn_base_s1,test,unseen,Voligel,teuweun,0.8123,0.0061
+P0038.jpg,crnn_base_s1,test,unseen,Sandin,fruc,0.841,0.0064
+P0039.jpg,crnn_base_s1,test,seen,Paloxi,sardin,0.8457,0.0084
+P0040.jpg,crnn_base_s1,test,seen,Domin,paloxi,0.9632,0.0065
+P0041.jpg,crnn_base_s1,test,seen,Sergel,domin,0.9987,0.0064
+P0042.jpg,crnn_base_s1,test,seen,HPR DS,ergat,0.7493,0.0064
+P0043.jpg,crnn_base_s1,test,unseen,Nitrofur,colicor,0.9198,0.0089
+P0044.jpg,crnn_base_s1,test,seen,Doxycap,niroful,0.9048,0.0064
+P0045.jpg,crnn_base_s1,test,unseen,???,doxyrap,0.8948,0.0064
+P0046.jpg,crnn_base_s1,test,seen,Omep,sypa,0.813,0.006
+P0047.jpg,crnn_base_s1,test,seen,Doxycap,omlp,0.8425,0.0059
+P0048.jpg,crnn_base_s1,test,unseen,Robac,doryap,0.9812,0.0077
+P0049.jpg,crnn_base_s1,test,seen,Omep,rolac,0.9999,0.0061
+P0050.jpg,crnn_base_s1,test,seen,CORTAN,omep,0.9994,0.0061
+P0051.jpg,crnn_base_s1,test,seen,VASCO,corlan,0.9465,0.0062
+P0052.jpg,crnn_base_s1,test,unseen,Losectil,nasco,0.9976,0.0068
+P0053.jpg,crnn_base_s1,test,seen,Paloxi,losectlu,0.7915,0.0063
+P0054.jpg,crnn_base_s1,test,unseen,Precabil,tonadav,0.8948,0.0065
+P0055.jpg,crnn_base_s1,test,unseen,Fougest,prcclil,0.8812,0.0059
+P0056.jpg,crnn_base_s1,test,seen,Omep,fregust,0.8234,0.0058
+P0057.jpg,crnn_base_s1,test,unseen,RUPIN,sltolix,0.8982,0.0065
+P0058.jpg,crnn_base_s1,test,seen,FEXO,reupin,0.9179,0.0081
+P0059.jpg,crnn_base_s1,test,seen,Omep,fexo,0.9291,0.0079
+P0060.jpg,crnn_base_s1,test,seen,Maxpro,visu ra for,0.8926,0.0058
+P0061.jpg,crnn_base_s1,test,seen,Sergel,texpro,0.86,0.0058
+P0062.jpg,crnn_base_s1,test,unseen,Disopan,serfx 0s,0.8107,0.0061
+P0063.jpg,crnn_base_s1,test,seen,Indever,drsopan,0.8385,0.006
+P0064.jpg,crnn_base_s1,test,unseen,N-MAX SO,hbeve 20,0.7651,0.006
+P0065.jpg,crnn_base_s1,test,seen,Sergel,nuax gol,0.7124,0.0078
+P0066.jpg,crnn_base_s1,test,seen,Domin,sexlo,0.9193,0.0061
+P0067.jpg,crnn_base_s1,test,unseen,Profenid Gel,dicaebl,0.8581,0.0064
+P0068.jpg,crnn_base_s1,test,unseen,Rudi 120,pooend se,0.8516,0.0066
+P0069.jpg,crnn_base_s1,test,seen,Sergel,reufen00,0.751,0.0078
+P0070.jpg,crnn_base_s1,test,unseen,Indever 10,sosls,0.4897,0.0062
+P0071.jpg,crnn_base_s1,test,seen,Etorix,idre os,0.7353,0.0064
+P0072.jpg,crnn_base_s1,test,seen,Traxyl,nexcitucid,0.7997,0.0062
+P0073.jpg,crnn_base_s1,test,unseen,Apeelo,zrax yl,0.9057,0.0059
+P0074.jpg,crnn_base_s1,test,seen,myolax,lnona plus,0.7152,0.0057
+P0075.jpg,crnn_base_s1,test,unseen,Tenocab,meroml 5,0.7113,0.008
+P0076.jpg,crnn_base_s1,test,unseen,Mixit,tnocab,0.8078,0.006
+P0077.jpg,crnn_base_s1,test,unseen,Radifil,bicopzppl,0.7303,0.0059
+P0078.jpg,crnn_base_s1,test,seen,Nervion,lcald,0.5396,0.0058
+P0079.jpg,crnn_base_s1,test,seen,Povital,relmlma d,0.7537,0.006
+P0080.jpg,crnn_base_s1,test,seen,Napa,napbas,0.9733,0.0074
+P0081.jpg,crnn_base_s1,test,unseen,Voligel,noliel,0.9358,0.0064
+P0082.jpg,crnn_base_s1,test,unseen,Apeelo,apeclo,0.9956,0.0071
+P0083.jpg,crnn_base_s1,test,unseen,Radifil,raditil,0.9004,0.0058
+P0084.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9044,0.0059
+P0085.jpg,crnn_base_s1,test,seen,Thyrox,tryprox,0.8718,0.0059
+P0086.jpg,crnn_base_s1,test,unseen,Voligel,voligel,0.9704,0.0078
+P0087.jpg,crnn_base_s1,test,seen,Etorix,etorix,0.9873,0.0077
+P0088.jpg,crnn_base_s1,test,unseen,Apeelo,apeclo,0.9986,0.0061
+P0089.jpg,crnn_base_s1,test,seen,myolax,molax,0.9772,0.0061
+P0090.jpg,crnn_base_s1,test,seen,Nervion,nervion,0.9959,0.0062
+P0091.jpg,crnn_base_s1,test,unseen,Esahil,esoril,0.7452,0.0063
+P0092.jpg,crnn_base_s1,test,seen,Kinate,kinete,0.9676,0.0078
+P0093.jpg,crnn_base_s1,test,unseen,Frulae,frulac,0.9125,0.0078
+P0094.jpg,crnn_base_s1,test,unseen,Mixit,mixit,0.9722,0.0065
+P0095.jpg,crnn_base_s1,test,unseen,Radifil,raditil,0.9711,0.006
+P0096.jpg,crnn_base_s1,test,seen,Nervion,nerrion,0.9308,0.006
+P0097.jpg,crnn_base_s1,test,seen,Povital,povital,0.9337,0.006
+P0098.jpg,crnn_base_s1,test,seen,Fylox,fylox,0.9848,0.0058
+P0099.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9836,0.007
+P0100.jpg,crnn_base_s1,test,seen,Etorix,etorix,0.9238,0.0079
+P0101.jpg,crnn_base_s1,test,seen,Telmacal,telmacal,0.9834,0.0059
+P0102.jpg,crnn_base_s1,test,seen,Rosu,rosn,0.9108,0.0057
+P0103.jpg,crnn_base_s1,test,unseen,Apeelo,apeclo,0.9303,0.0073
+P0104.jpg,crnn_base_s1,test,seen,Myolax,wyolax,0.8319,0.006
+P0105.jpg,crnn_base_s1,test,unseen,Cora DX,cora dx,0.933,0.0077
+P0106.jpg,crnn_base_s1,test,seen,Vonocab,dexnaaf,0.9967,0.0059
+P0107.jpg,crnn_base_s1,test,unseen,Duloxen,duloxen,0.9429,0.0059
+P0108.jpg,crnn_base_s1,test,seen,Fixocard,fixocard,0.9842,0.0056
+P0109.jpg,crnn_base_s1,test,unseen,Pregan,pregan,0.9828,0.0058
+P0110.jpg,crnn_base_s1,test,seen,Emep,emep,0.9817,0.0067
+P0111.jpg,crnn_base_s1,test,unseen,myotax,myolax,0.962,0.0074
+P0112.jpg,crnn_base_s1,test,seen,Napronex,naproner,0.8189,0.0065
+P0113.jpg,crnn_base_s1,test,seen,Avloclav,avloclav,0.9073,0.0059
+P0114.jpg,crnn_base_s1,test,unseen,Klobid,klabid,0.846,0.0058
+P0115.jpg,crnn_base_s1,test,seen,Montelon,montelon,0.9205,0.0058
+P0116.jpg,crnn_base_s1,test,seen,Vonocab,vonocalb,0.9166,0.0056
+P0117.jpg,crnn_base_s1,test,seen,Napa,napa,0.9999,0.0069
+P0118.jpg,crnn_base_s1,test,seen,Esohil,esotil,0.9864,0.0076
+P0119.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9994,0.0072
+P0120.jpg,crnn_base_s1,test,seen,Kinate,kinate,0.9174,0.006
+P0121.jpg,crnn_base_s1,test,unseen,Ulfix,llfix,0.9995,0.0057
+P0122.jpg,crnn_base_s1,test,seen,Montelon,montelon,0.9998,0.0061
+P0123.jpg,crnn_base_s1,test,unseen,Ezylife,egllifr,0.8347,0.006
+P0124.jpg,crnn_base_s1,test,unseen,TRD Couture,antal dntt,0.731,0.0059
+P0125.jpg,crnn_base_s1,test,seen,Turboclav,tarboclav,0.8533,0.0059
+P0126.jpg,crnn_base_s1,test,seen,Esotid,esotid,0.9827,0.0077
+P0127.jpg,crnn_base_s1,test,unseen,Nortum,noum,0.9986,0.0075
+P0128.jpg,crnn_base_s1,test,seen,Rupa,rupa,0.9862,0.0076
+P0129.jpg,crnn_base_s1,test,seen,Montelon,morteun,0.7119,0.0062
+P0130.jpg,crnn_base_s1,test,seen,Napa one,napa one,0.9918,0.006
+P0131.jpg,crnn_base_s1,test,unseen,Apeelo,apeclo,0.7856,0.0063
+P0132.jpg,crnn_base_s1,test,unseen,Prestal,frestel,0.8652,0.0059
+P0133.jpg,crnn_base_s1,test,unseen,Cidex,gifex,0.7071,0.0059
+P0134.jpg,crnn_base_s1,test,seen,Etorix,etorix,0.9994,0.0058
+P0135.jpg,crnn_base_s1,test,seen,Esohil,ssoril,0.8173,0.0075
+P0136.jpg,crnn_base_s1,test,seen,Napa one,kosruix-sr,0.7466,0.0062
+P0137.jpg,crnn_base_s1,test,seen,Nexe,nee,0.8571,0.0061
+P0138.jpg,crnn_base_s1,test,seen,Montelon,balmax org,0.8878,0.0059
+P0139.jpg,crnn_base_s1,test,unseen,Scluprud,souprud,0.7998,0.0057
+P0140.jpg,crnn_base_s1,test,seen,Synogen,synsgen,0.7778,0.0061
+P0141.jpg,crnn_base_s1,test,seen,Indever,indeven,0.9179,0.006
+P0142.jpg,crnn_base_s1,test,seen,Xyflo,xyflo,0.9516,0.0064
+P0143.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9056,0.0061
+P0144.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaof,0.9967,0.0059
+P0145.jpg,crnn_base_s1,test,seen,Xiva,xiva,0.9963,0.0061
+P0146.jpg,crnn_base_s1,test,unseen,Tuspel,tuspel,0.8351,0.006
+P0147.jpg,crnn_base_s1,test,seen,Clavutil,clavutil,0.9709,0.007
+P0148.jpg,crnn_base_s1,test,unseen,TRD Couture,tescontine,0.8877,0.0059
+P0149.jpg,crnn_base_s1,test,unseen,Merthomol,metaomol,0.9423,0.0058
+P0150.jpg,crnn_base_s1,test,seen,Synogen,cashical,0.7799,0.0057
+P0151.jpg,crnn_base_s1,test,unseen,Neurou,neurl,0.987,0.0061
+P0152.jpg,crnn_base_s1,test,unseen,Trypt,tryptin,0.8224,0.0075
+P0153.jpg,crnn_base_s1,test,unseen,Tuspel,zo-maps,0.8261,0.0076
+P0154.jpg,crnn_base_s1,test,unseen,Methox,metaox,0.963,0.0071
+P0155.jpg,crnn_base_s1,test,seen,Follison,follison,0.9112,0.0059
+P0156.jpg,crnn_base_s1,test,seen,Bilaxe,pifibro,0.7993,0.0057
+P0157.jpg,crnn_base_s1,test,unseen,Trilock 10,frriloco,0.9822,0.0061
+P0158.jpg,crnn_base_s1,test,seen,Rifagut,baxifolfpnep,0.8122,0.0078
+P0159.jpg,crnn_base_s1,test,unseen,Costan,costan,0.9884,0.0079
+P0160.jpg,crnn_base_s1,test,unseen,Levox,fevox,0.9438,0.0076
+P0161.jpg,crnn_base_s1,test,seen,Cortan,nexe mups,0.9242,0.0062
+P0162.jpg,crnn_base_s1,test,unseen,Limbix,imbix,0.8034,0.0063
+P0163.jpg,crnn_base_s1,test,seen,Indever,indevafe,0.6774,0.0079
+P0164.jpg,crnn_base_s1,test,seen,Xyflo,zo-mps,0.9399,0.0064
+P0165.jpg,crnn_base_s1,test,seen,Bilaxe,mervaa,0.8071,0.0061
+P0166.jpg,crnn_base_s1,test,seen,Beklo,beklo,0.8569,0.0072
+P0167.jpg,crnn_base_s1,test,unseen,Coragen-D,coraigen-d,0.9175,0.0065
+P0168.jpg,crnn_base_s1,test,unseen,TRD Coutine,tebcovutivue,0.8161,0.0071
+P0169.jpg,crnn_base_s1,test,unseen,prelics CR,prelicr,0.9457,0.0076
+P0170.jpg,crnn_base_s1,test,seen,Cortan,cotan,0.9564,0.0075
+P0171.jpg,crnn_base_s1,test,unseen,Trilock 10,frrilocko,0.8121,0.0076
+P0172.jpg,crnn_base_s1,test,unseen,Brezofil,beszofil,0.8945,0.0059
+P0173.jpg,crnn_base_s1,test,seen,Dinovo,nexe mups,0.9477,0.006
+P0174.jpg,crnn_base_s1,test,unseen,Nexemig,sppa ottaid,0.82,0.0059
+P0175.jpg,crnn_base_s1,test,seen,Elodep 5,elodep 5,0.9148,0.0062
+P0176.jpg,crnn_base_s1,test,seen,Rifagut,riout,0.7175,0.0061
+P0177.jpg,crnn_base_s1,test,unseen,Itoklav 50,ftokine 50,0.8486,0.0062
+P0178.jpg,crnn_base_s1,test,unseen,Coragen-D,urbodl n 20,0.6508,0.0076
+P0179.jpg,crnn_base_s1,test,seen,Clavutil,nex mupr,0.9081,0.0073
+P0180.jpg,crnn_base_s1,test,unseen,ALOS,acov,0.8997,0.0061
+P0181.jpg,crnn_base_s1,test,seen,Cortan,cootan,0.8528,0.0061
+P0182.jpg,crnn_base_s1,test,unseen,Bilax,bilar,0.7488,0.006
+P0183.jpg,crnn_base_s1,test,unseen,Trilock,trilocs,0.926,0.0065
+P0184.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe mupss,0.9867,0.0067
+P0185.jpg,crnn_base_s1,test,unseen,ocof,ocet,0.9142,0.0073
+P0186.jpg,crnn_base_s1,test,seen,Dinovo,dinovo,0.9864,0.0058
+P0187.jpg,crnn_base_s1,test,unseen,Nexemig,neurmil,0.8637,0.0064
+P0188.jpg,crnn_base_s1,test,unseen,Coragen-D,cofagu-d,0.7347,0.0067
+P0189.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxein,0.9028,0.0083
+P0190.jpg,crnn_base_s1,test,unseen,Rosuva 5,zoupo  0,0.6347,0.0075
+P0191.jpg,crnn_base_s1,test,unseen,Termitan,inmtake assfm,0.7207,0.0077
+P0192.jpg,crnn_base_s1,test,unseen,Limtab,duobo 5s,0.7474,0.0063
+P0193.jpg,crnn_base_s1,test,seen,Nexum Mups 20,lilsp 5,0.9173,0.006
+P0194.jpg,crnn_base_s1,test,unseen,Limbix,imbix,0.8095,0.006
+P0195.jpg,crnn_base_s1,test,unseen,Indever 20,ineoekeo 0,0.6255,0.0075
+P0196.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zo-mups so,0.8241,0.0077
+P0197.jpg,crnn_base_s1,test,unseen,Mervax,meian,0.8945,0.0059
+P0198.jpg,crnn_base_s1,test,seen,Beklo,bekevo,0.8314,0.0061
+P0199.jpg,crnn_base_s1,test,unseen,Coragen-D,coragen-d,0.9265,0.0068
+P0200.jpg,crnn_base_s1,test,seen,Clavutil,clavutil,0.9325,0.006
+P0201.jpg,crnn_base_s1,test,unseen,Trilock 10,frilock o,0.8886,0.0061
+P0202.jpg,crnn_base_s1,test,unseen,Brezofil 200,boesotil co60,0.7699,0.0073
+P0203.jpg,crnn_base_s1,test,seen,Beklo,bexlo,0.9613,0.0077
+P0204.jpg,crnn_base_s1,test,seen,Rifagut,ritagut,0.8786,0.0076
+P0205.jpg,crnn_base_s1,test,unseen,Zo.mups 20,sumpp,0.6351,0.0061
+P0206.jpg,crnn_base_s1,test,seen,Ecosprin Plus,ceosprin pluo,0.8175,0.0059
+P0207.jpg,crnn_base_s1,test,unseen,Rosuva 5,rosuva 5,0.9255,0.0061
+P0208.jpg,crnn_base_s1,test,unseen,Termitan,telmitan,0.9353,0.0068
+P0209.jpg,crnn_base_s1,test,unseen,Limtab,linstab,0.8794,0.008
+P0210.jpg,crnn_base_s1,test,seen,Nexum Mups 20,noxe mups,0.7904,0.007
+P0211.jpg,crnn_base_s1,test,seen,Clavutil,clavutil,0.9653,0.0059
+P0212.jpg,crnn_base_s1,test,seen,Zolfin,zolfia,0.911,0.0062
+P0213.jpg,crnn_base_s1,test,seen,Beklo,bekelo,0.9258,0.0071
+P0214.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zomups,0.9139,0.006
+P0215.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxien,0.9124,0.0065
+P0216.jpg,crnn_base_s1,test,unseen,TRD Coutine,tebcantive,0.7246,0.0077
+P0217.jpg,crnn_base_s1,test,unseen,Methomol,metaomol,0.9937,0.0075
+P0218.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxeey,0.8673,0.0079
+P0219.jpg,crnn_base_s1,test,unseen,Cor algen-D,cor mpeu-d,0.9263,0.0076
+P0220.jpg,crnn_base_s1,test,seen,DDR 30,dop 0,0.8867,0.0076
+P0221.jpg,crnn_base_s1,test,seen,Elodep 5,elodep 5,0.954,0.0069
+P0222.jpg,crnn_base_s1,test,seen,Itokine,itokine,0.8879,0.0076
+P0223.jpg,crnn_base_s1,test,unseen,Neuming,neumig,0.9913,0.0075
+P0224.jpg,crnn_base_s1,test,seen,Rivotril,rivoril,0.9068,0.0068
+P0225.jpg,crnn_base_s1,test,unseen,Duoblock,duoblocx,0.9031,0.0078
+P0226.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe mups,0.9493,0.0074
+P0227.jpg,crnn_base_s1,test,seen,Clavutil,clatil,0.9941,0.0062
+P0228.jpg,crnn_base_s1,test,seen,Itokine,fokine,0.8086,0.0063
+P0229.jpg,crnn_base_s1,test,unseen,Cinaron,ciat,0.8386,0.0077
+P0230.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zomupee,0.8501,0.0059
+P0231.jpg,crnn_base_s1,test,unseen,Atoz,aoe praius,0.8086,0.0068
+P0232.jpg,crnn_base_s1,test,unseen,Sup. Apelz,sup. apetid,0.9044,0.0068
+P0233.jpg,crnn_base_s1,test,unseen,TRD Coutine,tercovtinee,0.7753,0.0058
+P0234.jpg,crnn_base_s1,test,seen,Beklo,bexlo,0.9896,0.0064
+P0235.jpg,crnn_base_s1,test,unseen,Coralgue D,coralgu-d,0.882,0.0076
+P0236.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zomupe 20,0.815,0.0078
+P0237.jpg,crnn_base_s1,test,unseen,Ancor 5,ancop 5,0.8071,0.0069
+P0238.jpg,crnn_base_s1,test,unseen,Itolcive 80,itoein 10,0.7549,0.0077
+P0239.jpg,crnn_base_s1,test,seen,Zolfin,zoltin,0.8569,0.0076
+P0240.jpg,crnn_base_s1,test,unseen,Coralgue D,caralgeu-d,0.772,0.0079
+P0241.jpg,crnn_base_s1,test,unseen,Trilock 10,friloaso,0.9032,0.0072
+P0242.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zomupeso,0.9177,0.0063
+P0243.jpg,crnn_base_s1,test,unseen,Levox,levox,0.9968,0.0062
+P0244.jpg,crnn_base_s1,test,seen,Bilan,bilaa,0.9863,0.0062
+P0245.jpg,crnn_base_s1,test,unseen,Trilock,frrilacdr,0.7564,0.0062
+P0246.jpg,crnn_base_s1,test,seen,Ambrox,amerox,0.8463,0.0069
+P0247.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe muson,0.7163,0.006
+P0248.jpg,crnn_base_s1,test,seen,Texit,texit,0.9908,0.008
+P0249.jpg,crnn_base_s1,test,unseen,Esomand,eroovax,0.7315,0.006
+P0250.jpg,crnn_base_s1,test,seen,Rolac,rolac,0.9461,0.0063
+P0251.jpg,crnn_base_s1,test,unseen,Max dol,mexdof,0.9173,0.0061
+P0252.jpg,crnn_base_s1,test,unseen,Bromen,balomen,0.9339,0.0065
+P0253.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe nups,0.8696,0.0064
+P0254.jpg,crnn_base_s1,test,seen,Macrobac,macorooa f,0.772,0.0078
+P0255.jpg,crnn_base_s1,test,unseen,Periodontitis,percatontin,0.8927,0.0059
+P0256.jpg,crnn_base_s1,test,seen,clavutil,clavutil,0.9415,0.0058
+P0257.jpg,crnn_base_s1,test,unseen,Esover,esonler,0.9246,0.006
+P0258.jpg,crnn_base_s1,test,seen,Rolac,metyl,0.5955,0.0075
+P0259.jpg,crnn_base_s1,test,unseen,Lestarin,lestaim,0.9569,0.0064
+P0260.jpg,crnn_base_s1,test,seen,clavutil,clavutl,0.9912,0.0078
+P0261.jpg,crnn_base_s1,test,seen,Esmax,esmax,0.9729,0.0076
+P0262.jpg,crnn_base_s1,test,seen,Renova,renova,0.9391,0.0075
+P0263.jpg,crnn_base_s1,test,seen,Maxsulin,toxia orrl,0.8003,0.0061
+P0264.jpg,crnn_base_s1,test,unseen,Brezofil,breofil,0.9639,0.0079
+P0265.jpg,crnn_base_s1,test,unseen,Adovas,adgovas,0.7013,0.0078
+P0266.jpg,crnn_base_s1,test,seen,Monfast,mnaroe,0.8693,0.0074
+P0267.jpg,crnn_base_s1,test,seen,Texit,fexit,0.9385,0.0062
+P0268.jpg,crnn_base_s1,test,unseen,Esover,esovier,0.9751,0.0066
+P0269.jpg,crnn_base_s1,test,unseen,Fixcef Plus,feixcaf plus,0.9078,0.0078
+P0270.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe lups,0.9138,0.0064
+P0271.jpg,crnn_base_s1,test,seen,Texit,texit,0.9975,0.0071
+P0272.jpg,crnn_base_s1,test,unseen,Alfix,alafix,0.9941,0.0061
+P0273.jpg,crnn_base_s1,test,seen,Monfast,menfast,0.8038,0.0058
+P0274.jpg,crnn_base_s1,test,unseen,Neopenem,neopenem,0.9659,0.0078
+P0275.jpg,crnn_base_s1,test,seen,Dexter,dextel,0.8517,0.0066
+P0276.jpg,crnn_base_s1,test,unseen,Emprelina,empraina,0.8527,0.0058
+P0277.jpg,crnn_base_s1,test,seen,Maxsulin,mexuim,0.9868,0.0062
+P0278.jpg,crnn_base_s1,test,unseen,Rolip,roolp,0.9141,0.0061
+P0279.jpg,crnn_base_s1,test,seen,Clonapex,clonapex,0.9352,0.0076
+P0280.jpg,crnn_base_s1,test,seen,Denvar,denvar,0.9812,0.0067
+P0281.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.8548,0.0056
+P0282.jpg,crnn_base_s1,test,seen,Flux,f-lux,0.907,0.0076
+P0283.jpg,crnn_base_s1,test,seen,Filmet,filmet,0.9579,0.0059
+P0284.jpg,crnn_base_s1,test,unseen,??r??,torax,0.9993,0.0076
+P0285.jpg,crnn_base_s1,test,unseen,??r??,torax,0.9954,0.0064
+P0286.jpg,crnn_base_s1,test,seen,Fixgut,fixgut,0.9779,0.0065
+P0287.jpg,crnn_base_s1,test,seen,Clonapex,clonapex,0.9926,0.0064
+P0288.jpg,crnn_base_s1,test,seen,Ceevit,ceevit,0.9618,0.0063
+P0289.jpg,crnn_base_s1,test,unseen,Rafino Forte,batinol forte,0.8695,0.0064
+P0290.jpg,crnn_base_s1,test,seen,Voltalin,voltalin,0.7945,0.006
+P0291.jpg,crnn_base_s1,test,unseen,BONID,boall d,0.6789,0.0058
+P0292.jpg,crnn_base_s1,test,seen,Avolac,ferzilsof,0.8239,0.0068
+P0293.jpg,crnn_base_s1,test,seen,Xinc B,nerce,0.6543,0.0078
+P0294.jpg,crnn_base_s1,test,seen,Nexum Mups 20,mcxe lus,0.7744,0.0065
+P0295.jpg,crnn_base_s1,test,seen,Texit,texit,0.9174,0.006
+P0296.jpg,crnn_base_s1,test,seen,Fixgut,ceei oro,0.8477,0.0067
+P0297.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9998,0.0066
+P0298.jpg,crnn_base_s1,test,unseen,Alc,alc,0.9995,0.0063
+P0299.jpg,crnn_base_s1,test,seen,Indo,iado,0.8413,0.0076
+P0300.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9916,0.0067
+P0301.jpg,crnn_base_s1,test,unseen,Seko,seteo,0.9694,0.0062
+P0302.jpg,crnn_base_s1,test,seen,Nexe,naxe,0.964,0.0059
+P0303.jpg,crnn_base_s1,test,unseen,Zolivox,zelivax,0.6895,0.0075
+P0304.jpg,crnn_base_s1,test,seen,Renova,fenova,0.8625,0.0075
+P0305.jpg,crnn_base_s1,test,seen,Fixgut,fixgut,0.9464,0.0066
+P0306.jpg,crnn_base_s1,test,seen,Alcet,alcet,0.936,0.0067
+P0307.jpg,crnn_base_s1,test,seen,Spilac,spilac,0.994,0.0075
+P0308.jpg,crnn_base_s1,test,seen,Avolac,avolac,0.9129,0.006
+P0309.jpg,crnn_base_s1,test,unseen,Abicon,ascon,0.9837,0.0072
+P0310.jpg,crnn_base_s1,test,seen,Xyflo,xytio,0.9169,0.0078
+P0311.jpg,crnn_base_s1,test,unseen,Kindial-D,lindscal-d,0.907,0.0077
+P0312.jpg,crnn_base_s1,test,unseen,Hemofir FZ,hemofups,0.747,0.0077
+P0313.jpg,crnn_base_s1,test,unseen,Brodin,suofir,0.8787,0.0064
+P0314.jpg,crnn_base_s1,test,unseen,Gestrenol,onestenol,0.9088,0.0078
+P0315.jpg,crnn_base_s1,test,unseen,Feup,feup,0.9341,0.0064
+P0316.jpg,crnn_base_s1,test,seen,Ossica,ossica,0.9965,0.0058
+P0317.jpg,crnn_base_s1,test,seen,Esohil,esotil,0.984,0.0066
+P0318.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9945,0.0064
+P0319.jpg,crnn_base_s1,test,unseen,mixit,mixit,0.9631,0.0059
+P0320.jpg,crnn_base_s1,test,seen,Vonocab,vonocao,0.9518,0.0059
+P0321.jpg,crnn_base_s1,test,unseen,Itogut,itogut,0.9538,0.0059
+P0322.jpg,crnn_base_s1,test,seen,Syrup,syprp,0.818,0.0061
+P0323.jpg,crnn_base_s1,test,seen,Etorix,etorix,0.9997,0.0062
+P0324.jpg,crnn_base_s1,test,unseen,Ezytake,esytatr,0.8417,0.0055
+P0325.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9997,0.0061
+P0326.jpg,crnn_base_s1,test,unseen,Palonron,paloron,0.9875,0.006
+P0327.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9098,0.0076
+P0328.jpg,crnn_base_s1,test,seen,kinate,kinote,0.794,0.0078
+P0329.jpg,crnn_base_s1,test,unseen,Gintabac,oentabac,0.9197,0.0074
+P0330.jpg,crnn_base_s1,test,unseen,Tuspel,truypel,0.8608,0.0058
+P0331.jpg,crnn_base_s1,test,unseen,Telmocal,telmacal,0.9558,0.0073
+P0332.jpg,crnn_base_s1,test,unseen,mixit,mixit,0.9951,0.0062
+P0333.jpg,crnn_base_s1,test,unseen,Rodiflex,radiflex,0.958,0.0066
+P0334.jpg,crnn_base_s1,test,unseen,Napxon,napxon,0.9377,0.0081
+P0335.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.8892,0.0059
+P0336.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9598,0.0079
+P0337.jpg,crnn_base_s1,test,seen,Esohil,esotil,0.9884,0.0066
+P0338.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.8814,0.0061
+P0339.jpg,crnn_base_s1,test,seen,Ruchigold,putigold,0.8313,0.0064
+P0340.jpg,crnn_base_s1,test,unseen,Ciponaal,cipronaof,0.9313,0.0063
+P0341.jpg,crnn_base_s1,test,unseen,Azibact,axibact,0.8314,0.0071
+P0342.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9357,0.0063
+P0343.jpg,crnn_base_s1,test,unseen,Eylox,eylox,0.9428,0.0071
+P0344.jpg,crnn_base_s1,test,seen,Montelon,montelon,0.9493,0.0057
+P0345.jpg,crnn_base_s1,test,seen,Napa,napa,0.9965,0.0062
+P0346.jpg,crnn_base_s1,test,unseen,Neopem,neopem,0.9087,0.0062
+P0347.jpg,crnn_base_s1,test,unseen,Napxon,napxon,0.9971,0.0058
+P0348.jpg,crnn_base_s1,test,seen,Xiva,xiva,0.9375,0.0074
+P0349.jpg,crnn_base_s1,test,seen,xyflo,xyflo,0.8135,0.0081
+P0350.jpg,crnn_base_s1,test,seen,Esohil,esotil,0.9449,0.0062
+P0351.jpg,crnn_base_s1,test,seen,Kinate,kinate,0.9834,0.0066
+P0352.jpg,crnn_base_s1,test,unseen,Alben,alben,0.8302,0.0065
+P0353.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9958,0.0062
+P0354.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9921,0.0062
+P0355.jpg,crnn_base_s1,test,unseen,Sponocid,spinocid,0.9096,0.0063
+P0356.jpg,crnn_base_s1,test,seen,Texit,texit,0.9875,0.0075
+P0357.jpg,crnn_base_s1,test,unseen,Katomor,vetomen,0.829,0.0064
+P0358.jpg,crnn_base_s1,test,unseen,Purtisol,puidol,0.8873,0.0068
+P0359.jpg,crnn_base_s1,test,seen,Monas,monas,0.9902,0.0058
+P0360.jpg,crnn_base_s1,test,unseen,Normant,normauol,0.7802,0.006
+P0361.jpg,crnn_base_s1,test,seen,Loxodol,loxodol,0.9809,0.0075
+P0362.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9987,0.0064
+P0363.jpg,crnn_base_s1,test,seen,Vonocab,eri val,0.808,0.0064
+P0364.jpg,crnn_base_s1,test,seen,Avolac,avolac,0.9954,0.0064
+P0365.jpg,crnn_base_s1,test,seen,Apeclo,vada selutaw,0.8393,0.0056
+P0366.jpg,crnn_base_s1,test,unseen,Prestel,frestel,0.9137,0.006
+P0367.jpg,crnn_base_s1,test,unseen,Cinamycin,cinamycin,0.8654,0.0063
+P0368.jpg,crnn_base_s1,test,seen,Flamex,flamex,0.9968,0.0071
+P0369.jpg,crnn_base_s1,test,seen,Nexpro,nexpro,0.9995,0.0061
+P0370.jpg,crnn_base_s1,test,unseen,Ezytake,eltale,0.7318,0.0071
+P0371.jpg,crnn_base_s1,test,seen,Anustat,anustat,0.9793,0.0073
+P0372.jpg,crnn_base_s1,test,seen,Telmacal,telmacal,0.9135,0.0064
+P0373.jpg,crnn_base_s1,test,unseen,Coralcal,coralcal,0.9873,0.007
+P0374.jpg,crnn_base_s1,test,seen,Apeclo,apeclo,0.8891,0.0064
+P0375.jpg,crnn_base_s1,test,seen,Myolax,myolax,0.9754,0.0058
+P0376.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9994,0.0073
+P0377.jpg,crnn_base_s1,test,seen,Raditil,raditil,0.946,0.0065
+P0378.jpg,crnn_base_s1,test,seen,Apeclo,apeclo,0.9854,0.0064
+P0379.jpg,crnn_base_s1,test,seen,Myolax,omyolax,0.9375,0.0065
+P0380.jpg,crnn_base_s1,test,unseen,Decoral,dcoral,0.9954,0.0064
+P0381.jpg,crnn_base_s1,test,seen,Vonocab,vonacab,0.8573,0.007
+P0382.jpg,crnn_base_s1,test,seen,Fylox,fylox,0.9979,0.0095
+P0383.jpg,crnn_base_s1,test,seen,Montelon,montelon,0.9645,0.006
+P0384.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.8951,0.0058
+P0385.jpg,crnn_base_s1,test,unseen,Dexila,dexila,0.8682,0.0064
+P0386.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.935,0.0062
+P0387.jpg,crnn_base_s1,test,unseen,Napxon,napxon,0.9975,0.0072
+P0388.jpg,crnn_base_s1,test,seen,Apeclo,apeclo,0.9559,0.0066
+P0389.jpg,crnn_base_s1,test,seen,Nexpro,nexpro,0.9988,0.0059
+P0390.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9991,0.0059
+P0391.jpg,crnn_base_s1,test,unseen,Rostil,rostil,0.9607,0.0062
+P0392.jpg,crnn_base_s1,test,unseen,Bionic,bionic,0.9892,0.0067
+P0393.jpg,crnn_base_s1,test,seen,Napa,napa,0.9691,0.0064
+P0394.jpg,crnn_base_s1,test,unseen,Prestel,prestel,0.982,0.0061
+P0395.jpg,crnn_base_s1,test,seen,Tajenta,talesta,0.9133,0.0065
+P0396.jpg,crnn_base_s1,test,seen,Ecosprin,ecosprin,0.9344,0.0058
+P0397.jpg,crnn_base_s1,test,unseen,Mixit,maxit,0.9706,0.006
+P0398.jpg,crnn_base_s1,test,unseen,Medragust,metrapest,0.8933,0.0076
+P0399.jpg,crnn_base_s1,test,unseen,Dexnaat,dexnaaf,0.9994,0.006
+P0400.jpg,crnn_base_s1,test,unseen,Tojenta,taenta,0.96,0.0063
+P0401.jpg,crnn_base_s1,test,seen,Diaryl,diayl,0.9797,0.0062
+P0402.jpg,crnn_base_s1,test,seen,Tarlica,tarlica,0.9144,0.0058
+P0403.jpg,crnn_base_s1,test,seen,Raditil,radilil,0.9899,0.0062
+P0404.jpg,crnn_base_s1,test,seen,Fylox,fylox,0.8178,0.0064
+P0405.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.973,0.006
+P0406.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9391,0.0076
+P0407.jpg,crnn_base_s1,test,seen,myolax,myolax,0.9413,0.0077
+P0408.jpg,crnn_base_s1,test,seen,Raditil,raditil,0.9836,0.0068
+P0409.jpg,crnn_base_s1,test,seen,Montelon,montelon,0.9942,0.0058
+P0410.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9287,0.0064
+P0411.jpg,crnn_base_s1,test,seen,Apeclo,apeclo,0.9805,0.0068
+P0412.jpg,crnn_base_s1,test,unseen,Nebanol,nebanol,0.9931,0.0073
+P0413.jpg,crnn_base_s1,test,unseen,Prestel,preostel,0.8226,0.0058
+P0414.jpg,crnn_base_s1,test,unseen,Gestirenol,geestrenol,0.799,0.0059
+P0415.jpg,crnn_base_s1,test,unseen,Coraleal,coralcal,0.997,0.0067
+P0416.jpg,crnn_base_s1,test,unseen,Orofer,orofet,0.8893,0.0063
+P0417.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9101,0.0073
+P0418.jpg,crnn_base_s1,test,seen,Xyflo,xylilo,0.8236,0.0061
+P0419.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9835,0.007
+P0420.jpg,crnn_base_s1,test,unseen,Utifos,cotiflos,0.8655,0.0073
+P0421.jpg,crnn_base_s1,test,unseen,Elodep,elodop,0.9903,0.0069
+P0422.jpg,crnn_base_s1,test,seen,Tryptin,toptin,0.9365,0.0064
+P0423.jpg,crnn_base_s1,test,seen,Itokine,itokine,0.8896,0.0068
+P0424.jpg,crnn_base_s1,test,unseen,Atoz,taob pramisus,0.7419,0.006
+P0425.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe mups,0.8668,0.0068
+P0426.jpg,crnn_base_s1,test,seen,Clavutil,clavutil,0.9565,0.0061
+P0427.jpg,crnn_base_s1,test,unseen,Bilau,bilan,0.9314,0.0067
+P0428.jpg,crnn_base_s1,test,unseen,Trilock,frrilocds,0.8441,0.0062
+P0429.jpg,crnn_base_s1,test,unseen,ocof,doet,0.883,0.0076
+P0430.jpg,crnn_base_s1,test,seen,Cortan,cootaln,0.729,0.0064
+P0431.jpg,crnn_base_s1,test,seen,Ecosprin,esprtin,0.7234,0.0064
+P0432.jpg,crnn_base_s1,test,seen,Rosuva,rosuiva,0.8579,0.006
+P0433.jpg,crnn_base_s1,test,seen,Telmidip,teuuidip,0.8646,0.0061
+P0434.jpg,crnn_base_s1,test,unseen,Zo.mups 20,zomaps,0.8991,0.0058
+P0435.jpg,crnn_base_s1,test,unseen,Levox,levox,0.9231,0.0068
+P0436.jpg,crnn_base_s1,test,unseen,Bilau,bolact,0.8055,0.0071
+P0437.jpg,crnn_base_s1,test,unseen,Trilock,trrilocid,0.9382,0.0071
+P0438.jpg,crnn_base_s1,test,unseen,Brezofil,boesofil,0.823,0.0067
+P0439.jpg,crnn_base_s1,test,seen,Ambrox,ambrox,0.9415,0.0062
+P0440.jpg,crnn_base_s1,test,seen,Telmidip,teluuidip,0.8923,0.0074
+P0441.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9979,0.0076
+P0442.jpg,crnn_base_s1,test,unseen,Bilau,haeitix,0.849,0.0065
+P0443.jpg,crnn_base_s1,test,seen,Itokine,itolinl,0.9275,0.0059
+P0444.jpg,crnn_base_s1,test,seen,Nexum Mups 20,nexe mups,0.9043,0.0063
+P0445.jpg,crnn_base_s1,test,unseen,Brodil,brrodil,0.9045,0.0065
+P0446.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.8439,0.0058
+P0447.jpg,crnn_base_s1,test,seen,pantonix,patonx,0.8903,0.006
+P0448.jpg,crnn_base_s1,test,seen,Bilaxe,ccos-d,0.8567,0.0058
+P0449.jpg,crnn_base_s1,test,unseen,Tigover,tigover,0.9145,0.006
+P0450.jpg,crnn_base_s1,test,unseen,Raditril,raditril,0.9978,0.0057
+P0451.jpg,crnn_base_s1,test,seen,melpred,melprad,0.9865,0.0079
+P0452.jpg,crnn_base_s1,test,seen,Esohil,esohil,0.9133,0.0076
+P0453.jpg,crnn_base_s1,test,unseen,Apeelo,apcclo,0.8722,0.0073
+P0454.jpg,crnn_base_s1,test,unseen,Telmiaip,telnmidip,0.9047,0.0091
+P0455.jpg,crnn_base_s1,test,seen,Rivo,axlancx,0.8657,0.0062
+P0456.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9204,0.0072
+P0457.jpg,crnn_base_s1,test,seen,Napa,napa,0.966,0.006
+P0458.jpg,crnn_base_s1,test,seen,xyflo,sypflo,0.9174,0.006
+P0459.jpg,crnn_base_s1,test,unseen,Tuspel,trusypel,0.7382,0.0064
+P0460.jpg,crnn_base_s1,test,seen,Esohil,esotil,0.9985,0.0078
+P0461.jpg,crnn_base_s1,test,seen,Rivo,rivo,0.9721,0.0059
+P0462.jpg,crnn_base_s1,test,unseen,Adora,adora,0.9469,0.0079
+P0463.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.974,0.0078
+P0464.jpg,crnn_base_s1,test,seen,Ligazid,ligad,0.87,0.0058
+P0465.jpg,crnn_base_s1,test,unseen,Telmiva,temiva,0.9952,0.0056
+P0466.jpg,crnn_base_s1,test,unseen,Furotil,frotil,0.9863,0.0061
+P0467.jpg,crnn_base_s1,test,unseen,Alatol,alatxaol,0.7707,0.0082
+P0468.jpg,crnn_base_s1,test,unseen,Coralcal,cora szd,0.8855,0.0075
+P0469.jpg,crnn_base_s1,test,seen,Nexe,nexo,0.914,0.0064
+P0470.jpg,crnn_base_s1,test,seen,Itokine,itoline,0.8895,0.0061
+P0471.jpg,crnn_base_s1,test,seen,Tryptin,troptid,0.887,0.006
+P0472.jpg,crnn_base_s1,test,seen,Nexe mups,nexe mups,0.8476,0.0065
+P0473.jpg,crnn_base_s1,test,unseen,Duoblock,duoblocx,0.8812,0.0077
+P0474.jpg,crnn_base_s1,test,unseen,Inderal,indovao,0.9304,0.0067
+P0475.jpg,crnn_base_s1,test,unseen,Coralcal,caplcal,0.9541,0.0065
+P0476.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9022,0.0069
+P0477.jpg,crnn_base_s1,test,seen,Vonocab,vonocalb,0.9922,0.0061
+P0478.jpg,crnn_base_s1,test,unseen,Gavinaaf,govinaaf,0.9364,0.0066
+P0479.jpg,crnn_base_s1,test,unseen,Rhinomist,prinomist,0.8168,0.0062
+P0480.jpg,crnn_base_s1,test,unseen,Nopxon,napxonn,0.9564,0.0058
+P0481.jpg,crnn_base_s1,test,unseen,Carticare,warticare,0.9114,0.0073
+P0482.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9619,0.0065
+P0483.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9654,0.0065
+P0484.jpg,crnn_base_s1,test,seen,Raditil,raditil,0.9149,0.0063
+P0485.jpg,crnn_base_s1,test,unseen,Ralee,ralec,0.9113,0.0055
+P0486.jpg,crnn_base_s1,test,unseen,Prestel,prestel,0.9625,0.0077
+P0487.jpg,crnn_base_s1,test,unseen,Rofixim,rolixim,0.904,0.0061
+P0488.jpg,crnn_base_s1,test,seen,Nexpro,nexpro,0.9989,0.006
+P0489.jpg,crnn_base_s1,test,unseen,Vonorab,vonocab,0.9983,0.0074
+P0490.jpg,crnn_base_s1,test,seen,kinate,kinate,0.8931,0.0061
+P0491.jpg,crnn_base_s1,test,seen,Algin,algin,0.9809,0.0054
+P0492.jpg,crnn_base_s1,test,unseen,ucrafate,lcrofate,0.8672,0.0076
+P0493.jpg,crnn_base_s1,test,unseen,Gavinaaf,gavinaaf,0.9762,0.0076
+P0494.jpg,crnn_base_s1,test,seen,Duracef,doracef,0.9517,0.0071
+P0495.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.7709,0.0057
+P0496.jpg,crnn_base_s1,test,unseen,Fixgul,fixgt,0.9951,0.0075
+P0497.jpg,crnn_base_s1,test,seen,Rolac,rolac,0.9976,0.0066
+P0498.jpg,crnn_base_s1,test,seen,Napa,napa,0.9975,0.0062
+P0499.jpg,crnn_base_s1,test,seen,Alcet,alct,0.9075,0.0058
+P0500.jpg,crnn_base_s1,test,seen,Arlin,arlin,0.9777,0.0056
+P0501.jpg,crnn_base_s1,test,seen,Spilac,spilac,0.9773,0.0068
+P0502.jpg,crnn_base_s1,test,unseen,Lactu,lactl,0.9935,0.0075
+P0503.jpg,crnn_base_s1,test,seen,Nexe mups,nexemups,0.9111,0.0062
+P0504.jpg,crnn_base_s1,test,seen,Algin,algin,0.9363,0.0064
+P0505.jpg,crnn_base_s1,test,seen,Nexpro,nexpro,0.9287,0.0062
+P0506.jpg,crnn_base_s1,test,seen,Kinate,kinate,0.7698,0.006
+P0507.jpg,crnn_base_s1,test,seen,Amilin,amilin,0.9365,0.0072
+P0508.jpg,crnn_base_s1,test,seen,Utromeg,utromeg,0.8334,0.0074
+P0509.jpg,crnn_base_s1,test,unseen,Apeelo,apeclo,0.9827,0.006
+P0510.jpg,crnn_base_s1,test,unseen,Prestel,prestel,0.8878,0.0062
+P0511.jpg,crnn_base_s1,test,seen,Fylox,fylox,0.871,0.0059
+P0512.jpg,crnn_base_s1,test,seen,Avloclav,avloclav,0.9353,0.0078
+P0513.jpg,crnn_base_s1,test,unseen,Klabid,kylabid,0.8076,0.0055
+P0514.jpg,crnn_base_s1,test,unseen,Dexila,dexila,0.9528,0.0059
+P0515.jpg,crnn_base_s1,test,unseen,Atozen,aloen,0.8545,0.0057
+P0516.jpg,crnn_base_s1,test,seen,Napa,napa,0.996,0.0059
+P0517.jpg,crnn_base_s1,test,unseen,Mixit,mixit,0.998,0.0075
+P0518.jpg,crnn_base_s1,test,seen,Normens,normens,0.9683,0.0064
+P0519.jpg,crnn_base_s1,test,seen,Raditil,raditil,0.9955,0.0058
+P0520.jpg,crnn_base_s1,test,seen,Vonocab,vonocab,0.9976,0.0062
+P0521.jpg,crnn_base_s1,test,seen,Furotil Plus,furotilftus,0.8619,0.0063
+P0522.jpg,crnn_base_s1,test,seen,Algin,agin,0.8272,0.0061
+P0523.jpg,crnn_base_s1,test,seen,hemofix,heunofx,0.8106,0.0063
+P0524.jpg,crnn_base_s1,test,unseen,kindical D,kindrcal-d,0.8961,0.0059
+P0525.jpg,crnn_base_s1,test,unseen,Gestrenol,ceetrenol,0.9076,0.0073
+P0526.jpg,crnn_base_s1,test,unseen,Feup,feup,0.9008,0.0071
+P0527.jpg,crnn_base_s1,test,unseen,Cidex,cidex,0.9951,0.0075
+P0528.jpg,crnn_base_s1,test,seen,Nexpro,nexpro,0.9983,0.0083
+P0529.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9648,0.0059
+P0530.jpg,crnn_base_s1,test,unseen,Airmont,ayrmont,0.7609,0.0076
+P0531.jpg,crnn_base_s1,test,unseen,Sardopa,sardopa,0.9439,0.0066
+P0532.jpg,crnn_base_s1,test,unseen,Adovas,adovas,0.8943,0.0077
+P0533.jpg,crnn_base_s1,test,seen,Normens,normed,0.9289,0.0061
+P0534.jpg,crnn_base_s1,test,seen,Loxodol,loxodol,0.9683,0.0066
+P0535.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9954,0.0065
+P0536.jpg,crnn_base_s1,test,unseen,Seko,seto,0.9066,0.0061
+P0537.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9997,0.0067
+P0538.jpg,crnn_base_s1,test,seen,Indo,ind0,0.6509,0.0059
+P0539.jpg,crnn_base_s1,test,unseen,Seko,set b,0.9097,0.0059
+P0540.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9681,0.0061
+P0541.jpg,crnn_base_s1,test,seen,Texit,texit,0.9988,0.0066
+P0542.jpg,crnn_base_s1,test,seen,Finix,p-nix,0.8634,0.0062
+P0543.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9132,0.0059
+P0544.jpg,crnn_base_s1,test,unseen,Seko,beo,0.9331,0.007
+P0545.jpg,crnn_base_s1,test,unseen,Seko,sel,0.9154,0.0061
+P0546.jpg,crnn_base_s1,test,seen,Esonix,fbmax,0.8188,0.0058
+P0547.jpg,crnn_base_s1,test,unseen,K-flex,aflan,0.8259,0.0061
+P0548.jpg,crnn_base_s1,test,unseen,herpex,gar pex,0.9404,0.0058
+P0549.jpg,crnn_base_s1,test,seen,Indo,i-ndo,0.6035,0.0064
+P0550.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9933,0.0064
+P0551.jpg,crnn_base_s1,test,unseen,Seko,sefrs,0.7748,0.0081
+P0552.jpg,crnn_base_s1,test,unseen,Seko,setero,0.8551,0.0076
+P0553.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9783,0.0067
+P0554.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.9998,0.0058
+P0555.jpg,crnn_base_s1,test,unseen,Seko,seo,0.9974,0.0059
+P0556.jpg,crnn_base_s1,test,seen,Indo,indo,0.7682,0.0058
+P0557.jpg,crnn_base_s1,test,seen,Nexe,neexe,0.9251,0.0063
+P0558.jpg,crnn_base_s1,test,seen,Arlin,anlin,0.8903,0.0061
+P0559.jpg,crnn_base_s1,test,seen,Ceevit,ceevit,0.9014,0.006
+P0560.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9313,0.0068
+P0561.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9971,0.0066
+P0562.jpg,crnn_base_s1,test,unseen,Ezytake,ezytalac,0.8063,0.0061
+P0563.jpg,crnn_base_s1,test,unseen,viodin,viodin,0.8736,0.006
+P0564.jpg,crnn_base_s1,test,seen,Anustat,anustat,0.9659,0.0077
+P0565.jpg,crnn_base_s1,test,seen,Tryptin,tryprtin,0.8752,0.0059
+P0566.jpg,crnn_base_s1,test,seen,Montelon,montelm,0.9767,0.0063
+P0567.jpg,crnn_base_s1,test,unseen,Lyric,loric,0.9818,0.0058
+P0568.jpg,crnn_base_s1,test,seen,Dextac,dextac,0.9991,0.0061
+P0569.jpg,crnn_base_s1,test,unseen,Flexi,flaxi,0.9906,0.0062
+P0570.jpg,crnn_base_s1,test,seen,Beklo,bel 10,0.7647,0.0059
+P0571.jpg,crnn_base_s1,test,seen,Xiva,xiva,0.9984,0.0066
+P0572.jpg,crnn_base_s1,test,seen,Xyflo,sypto,0.8896,0.0067
+P0573.jpg,crnn_base_s1,test,seen,Bilaxe,bilaxe,0.9685,0.0063
+P0574.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9928,0.0062
+P0575.jpg,crnn_base_s1,test,seen,Frenxit,frerxit,0.8228,0.0075
+P0576.jpg,crnn_base_s1,test,seen,Bexitrol,bexitrol,0.9144,0.006
+P0577.jpg,crnn_base_s1,test,seen,Methicap,metricp,0.9964,0.0069
+P0578.jpg,crnn_base_s1,test,seen,Cefotil,cefotil,0.9564,0.008
+P0579.jpg,crnn_base_s1,test,seen,Nexe,nexe,0.92,0.0066
+P0580.jpg,crnn_base_s1,test,seen,HPR DS,hpr ds,0.8507,0.0062
+P0581.jpg,crnn_base_s1,test,seen,Fixocard,fixocard,0.9249,0.0074
+P0582.jpg,crnn_base_s1,test,seen,Telmacal,telmacal,0.8648,0.0061
+P0583.jpg,crnn_base_s1,test,seen,Tajenta,tajenta,0.93,0.0057
+P0584.jpg,crnn_base_s1,test,seen,Diaryl,dial,0.9005,0.0059
+P0585.jpg,crnn_base_s1,test,unseen,mixit,mixit,0.9844,0.006
+P0586.jpg,crnn_base_s1,test,seen,Dexnaaf,dexnaaf,0.9911,0.0077
+P0587.jpg,crnn_base_s1,test,seen,Povital,povital,0.9904,0.0063
+P0588.jpg,crnn_base_s1,test,seen,Flamyd,flamyd,0.8151,0.0063
+P0589.jpg,crnn_base_s1,test,unseen,Delanix,delanix,0.9778,0.0064
+P0590.jpg,crnn_base_s1,test,seen,Torax,torax,0.9965,0.0063
+P0591.jpg,crnn_base_s1,test,seen,Fixgut,fixgut,0.8958,0.0059
+P0592.jpg,crnn_base_s1,test,seen,Ratinol,ratinof,0.9844,0.0076
+P0593.jpg,crnn_base_s1,test,seen,Lactomore,cactimoe,0.8861,0.0064
+P0594.jpg,crnn_base_s1,test,seen,Novotril,norotril,0.8981,0.0062
+P0595.jpg,crnn_base_s1,test,seen,Voltalin,voltalin,0.9529,0.0063
+P0596.jpg,crnn_base_s1,test,seen,Telmivas,tedmivas,0.8652,0.0059
+P0597.jpg,crnn_base_s1,test,seen,Pantonix,pantorax,0.9257,0.0063
+P0598.jpg,crnn_base_s1,test,unseen,fusid,fsid,0.9324,0.0065
+P0599.jpg,crnn_base_s1,test,unseen,Anfree,anfne,0.9616,0.0057
+P0600.jpg,crnn_base_s1,test,unseen,Disopan,disopain,0.9054,0.006
+P0601.jpg,crnn_base_s1,test,unseen,Amlocal,androcaf,0.8034,0.0056
+P0602.jpg,crnn_base_s1,test,seen,escilex,eslilex5,0.9547,0.0058
+P0603.jpg,crnn_base_s1,test,unseen,Estes 300,estes so0,0.8554,0.0064
+P0604.jpg,crnn_base_s1,test,seen,escilex,cfilox,0.9705,0.006
+P0605.jpg,crnn_base_s1,test,unseen,Analac,aulac,0.9201,0.0077
+P0606.jpg,crnn_base_s1,test,seen,Zimax,bimax,0.955,0.0073
+P0607.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9827,0.0386
+P0608.jpg,crnn_base_s1,test,seen,Xinc,xync,0.9078,0.0073
+P0609.jpg,crnn_base_s1,test,unseen,Ben A,dona,0.9918,0.0077
+P0610.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9887,0.006
+P0611.jpg,crnn_base_s1,test,unseen,Vorinox,vorirox,0.9992,0.006
+P0612.jpg,crnn_base_s1,test,seen,Xyril,xyril,0.9943,0.0055
+P0613.jpg,crnn_base_s1,test,seen,Fenadin,femalin,0.9234,0.0057
+P0614.jpg,crnn_base_s1,test,seen,Bilan,bilav,0.9104,0.0058
+P0615.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.8486,0.0061
+P0616.jpg,crnn_base_s1,test,unseen,Deflacort,dolfacf,0.8344,0.0079
+P0617.jpg,crnn_base_s1,test,unseen,Estes 300,canficid,0.9134,0.006
+P0618.jpg,crnn_base_s1,test,seen,clavusef,clavuff,0.8809,0.0066
+P0619.jpg,crnn_base_s1,test,seen,DON A,dona,0.9988,0.0058
+P0620.jpg,crnn_base_s1,test,unseen,Panaseng,pama erg,0.74,0.0063
+P0621.jpg,crnn_base_s1,test,seen,xinc B,xinc b,0.9008,0.0075
+P0622.jpg,crnn_base_s1,test,seen,M-Kast,m-lucas,0.9641,0.0059
+P0623.jpg,crnn_base_s1,test,unseen,Bexter,bextw,0.8243,0.0062
+P0624.jpg,crnn_base_s1,test,seen,cildip,colp,0.7575,0.0076
+P0625.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.983,0.0077
+P0626.jpg,crnn_base_s1,test,unseen,vorinox,vorirox,0.9819,0.0062
+P0627.jpg,crnn_base_s1,test,seen,Xyril,xyril,0.9981,0.0065
+P0628.jpg,crnn_base_s1,test,seen,Fenadin,fenalin,0.8197,0.0067
+P0629.jpg,crnn_base_s1,test,seen,Bilan,bilan,0.9981,0.0061
+P0630.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9825,0.0062
+P0631.jpg,crnn_base_s1,test,unseen,Phenocid,plhenocid,0.9629,0.0062
+P0632.jpg,crnn_base_s1,test,unseen,viglimet,dotect,0.7376,0.0064
+P0633.jpg,crnn_base_s1,test,unseen,Glymed,vigfimf,0.9697,0.0063
+P0634.jpg,crnn_base_s1,test,seen,Dexter,glymfa,0.7893,0.0056
+P0635.jpg,crnn_base_s1,test,unseen,ropitor,dexter,0.8916,0.0077
+P0636.jpg,crnn_base_s1,test,seen,Neuroxen,ropitn,0.9779,0.0073
+P0637.jpg,crnn_base_s1,test,unseen,methomol,neuroxew,0.9121,0.0059
+P0638.jpg,crnn_base_s1,test,seen,Relaxo,melho maf,0.9199,0.0066
+P0639.jpg,crnn_base_s1,test,seen,Dexter,relaxo,0.9251,0.0069
+P0640.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9307,0.0062
+P0641.jpg,crnn_base_s1,test,seen,Emlidus,emlidus,0.9375,0.0064
+P0642.jpg,crnn_base_s1,test,unseen,lanolin,neurolin,0.9601,0.0074
+P0643.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucas 10,0.9635,0.0057
+P0644.jpg,crnn_base_s1,test,seen,DON A,do a,0.9807,0.0062
+P0645.jpg,crnn_base_s1,test,seen,Xinc,xinc,0.9953,0.0064
+P0646.jpg,crnn_base_s1,test,seen,norium,norium,0.9989,0.0064
+P0647.jpg,crnn_base_s1,test,seen,Nameton,nameten,0.836,0.0069
+P0648.jpg,crnn_base_s1,test,unseen,voligel,vofigel,0.9026,0.0062
+P0649.jpg,crnn_base_s1,test,unseen,Gel,aep,0.8251,0.0057
+P0650.jpg,crnn_base_s1,test,unseen,Combicid,cenficid,0.81,0.0074
+P0651.jpg,crnn_base_s1,test,seen,cildip,cmrl,0.9376,0.0062
+P0652.jpg,crnn_base_s1,test,unseen,Naproxen,nexoxen,0.8887,0.0056
+P0653.jpg,crnn_base_s1,test,seen,Salost,sulost,0.9344,0.006
+P0654.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9881,0.0073
+P0655.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucas 10,0.9529,0.006
+P0656.jpg,crnn_base_s1,test,unseen,propenta,profraf,0.8964,0.0056
+P0657.jpg,crnn_base_s1,test,seen,Ecosprin,ecosrin,0.9793,0.0059
+P0658.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9829,0.0057
+P0659.jpg,crnn_base_s1,test,seen,Dexter,dexl,0.9995,0.0074
+P0660.jpg,crnn_base_s1,test,unseen,Gefapix,cefapix,0.8352,0.0075
+P0661.jpg,crnn_base_s1,test,unseen,Monas 10,monaslo,0.891,0.0073
+P0662.jpg,crnn_base_s1,test,seen,fexo,fexo,0.9493,0.0062
+P0663.jpg,crnn_base_s1,test,seen,Dexter,dexter 6,0.8399,0.0059
+P0664.jpg,crnn_base_s1,test,seen,Neuroxen,natumef,0.9672,0.006
+P0665.jpg,crnn_base_s1,test,seen,m-lucas 10,arth,0.7123,0.0055
+P0666.jpg,crnn_base_s1,test,unseen,Naproxen,neuroxen,0.9624,0.0062
+P0667.jpg,crnn_base_s1,test,unseen,radiflex,rasiffex,0.841,0.0059
+P0668.jpg,crnn_base_s1,test,seen,DON A,halborl dx,0.8151,0.0058
+P0669.jpg,crnn_base_s1,test,seen,Dexter 60,dexter 60,0.9604,0.0059
+P0670.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.9192,0.0057
+P0671.jpg,crnn_base_s1,test,unseen,moxilin,mxilin,0.8268,0.0062
+P0672.jpg,crnn_base_s1,test,seen,Montene,montene,0.9392,0.0061
+P0673.jpg,crnn_base_s1,test,seen,Fenadin,fenalin,0.9133,0.0076
+P0674.jpg,crnn_base_s1,test,seen,Napa,nepa,0.8373,0.0074
+P0675.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.8332,0.0063
+P0676.jpg,crnn_base_s1,test,unseen,probio,protio,0.9938,0.0056
+P0677.jpg,crnn_base_s1,test,seen,DON A,dona,0.9726,0.0061
+P0678.jpg,crnn_base_s1,test,unseen,denixil,devixil,0.9201,0.0076
+P0679.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxen,0.997,0.0076
+P0680.jpg,crnn_base_s1,test,seen,Asynta,asyoa,0.9506,0.0061
+P0681.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9256,0.0069
+P0682.jpg,crnn_base_s1,test,seen,Bislol,cnoleefe,0.7876,0.0057
+P0683.jpg,crnn_base_s1,test,seen,rosu,ef,0.8711,0.0063
+P0684.jpg,crnn_base_s1,test,seen,Dexter,resf,0.6969,0.0058
+P0685.jpg,crnn_base_s1,test,seen,Alfane,b oftorre,0.687,0.0059
+P0686.jpg,crnn_base_s1,test,seen,DON A,don a,0.9977,0.0058
+P0687.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9548,0.0077
+P0688.jpg,crnn_base_s1,test,seen,Avolac,aolac,0.988,0.0076
+P0689.jpg,crnn_base_s1,test,unseen,Toramax,toramex,0.9032,0.0061
+P0690.jpg,crnn_base_s1,test,seen,Relentus,relenten,0.9907,0.0056
+P0691.jpg,crnn_base_s1,test,seen,arth,arh,0.8518,0.007
+P0692.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxen,0.8904,0.007
+P0693.jpg,crnn_base_s1,test,unseen,Calbon,calboral,0.999,0.0058
+P0694.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.8775,0.0059
+P0695.jpg,crnn_base_s1,test,unseen,Flamfix,flentix,0.9609,0.0057
+P0696.jpg,crnn_base_s1,test,seen,arth,aru,0.7239,0.007
+P0697.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxen,0.9247,0.0071
+P0698.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucasl0,0.8163,0.0062
+P0699.jpg,crnn_base_s1,test,seen,m-lucas,m-lucas,0.881,0.0057
+P0700.jpg,crnn_base_s1,test,seen,Fenadin,femfw,0.7946,0.0057
+P0701.jpg,crnn_base_s1,test,unseen,Terbikill,terbiil,0.9352,0.0055
+P0702.jpg,crnn_base_s1,test,seen,Xyril,xyroil,0.8648,0.0059
+P0703.jpg,crnn_base_s1,test,seen,Biscor,biscor,0.9855,0.0073
+P0704.jpg,crnn_base_s1,test,seen,Dexter,dexer,0.9929,0.0069
+P0705.jpg,crnn_base_s1,test,unseen,Combicid,calbicid,0.7953,0.0073
+P0706.jpg,crnn_base_s1,test,seen,Gintex,glintex,0.9169,0.0077
+P0707.jpg,crnn_base_s1,test,seen,Estes,estes,0.9833,0.0066
+P0708.jpg,crnn_base_s1,test,unseen,Setra,sexr,0.8014,0.0064
+P0709.jpg,crnn_base_s1,test,seen,Escilex,eslilex,0.9486,0.0078
+P0710.jpg,crnn_base_s1,test,seen,vigorex,vigorex,0.9587,0.0065
+P0711.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9818,0.0058
+P0712.jpg,crnn_base_s1,test,seen,E-vit,e-vit,0.9367,0.0062
+P0713.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucas 10,0.977,0.0056
+P0714.jpg,crnn_base_s1,test,seen,Ecosprin Plus,ecosprin plus,0.9462,0.0062
+P0715.jpg,crnn_base_s1,test,seen,Rivarox,rivyox,0.9417,0.0087
+P0716.jpg,crnn_base_s1,test,seen,Bislol,biscor,0.9967,0.0064
+P0717.jpg,crnn_base_s1,test,seen,rosu,rosu,0.9988,0.0062
+P0718.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9597,0.0069
+P0719.jpg,crnn_base_s1,test,seen,Alfane,afac,0.8871,0.0065
+P0720.jpg,crnn_base_s1,test,seen,Neuroxen,neuroxen,0.9865,0.0073
+P0721.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucas 10,0.951,0.006
+P0722.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9071,0.0077
+P0723.jpg,crnn_base_s1,test,seen,Calboral dx,calboral-dx,0.966,0.0069
+P0724.jpg,crnn_base_s1,test,unseen,deviry,devixil,0.8847,0.0061
+P0725.jpg,crnn_base_s1,test,seen,Bislol,sfeoy,0.7127,0.006
+P0726.jpg,crnn_base_s1,test,seen,rosu,care,0.9978,0.0062
+P0727.jpg,crnn_base_s1,test,unseen,vbi care,ubicore,0.9933,0.0064
+P0728.jpg,crnn_base_s1,test,unseen,ENQ,ena,0.998,0.0066
+P0729.jpg,crnn_base_s1,test,unseen,Setra,sexa,0.8607,0.0058
+P0730.jpg,crnn_base_s1,test,seen,Gintex,gintex,0.9394,0.0061
+P0731.jpg,crnn_base_s1,test,seen,vigorex,vigorex,0.9454,0.0076
+P0732.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9354,0.0059
+P0733.jpg,crnn_base_s1,test,seen,clacef,clacef,0.9992,0.0079
+P0734.jpg,crnn_base_s1,test,seen,m-lucas 10,m-lucas,0.9143,0.0064
+P0735.jpg,crnn_base_s1,test,seen,acliz plus,doxeofllime,0.7174,0.0062
+P0736.jpg,crnn_base_s1,test,seen,Dexter,dekfacaf,0.7221,0.0056
+P0737.jpg,crnn_base_s1,test,unseen,Amlip,dexter,0.8534,0.0062
+P0738.jpg,crnn_base_s1,test,seen,Cildip,cildip,0.9684,0.0065
+P0739.jpg,crnn_base_s1,test,unseen,denixil,devixil,0.9361,0.0065
+P0740.jpg,crnn_base_s1,test,unseen,folzin,polzin,0.8676,0.0061
+P0741.jpg,crnn_base_s1,test,seen,Calboral,calborl,0.9537,0.006
+P0742.jpg,crnn_base_s1,test,seen,esprazo,besprazo,0.9839,0.0058
+P0743.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9996,0.0063
+P0744.jpg,crnn_base_s1,test,seen,acliz plus,aliz plus,0.9377,0.0064
+P0745.jpg,crnn_base_s1,test,unseen,geolan,geofon,0.8634,0.0063
+P0746.jpg,crnn_base_s1,test,seen,naprox,naprox,0.9996,0.0058
+P0747.jpg,crnn_base_s1,test,seen,esprazo,esprazo,0.901,0.0062
+P0748.jpg,crnn_base_s1,test,seen,Napa,napa,0.9998,0.0057
+P0749.jpg,crnn_base_s1,test,seen,Zimax,zimax,0.8235,0.0059
+P0750.jpg,crnn_base_s1,test,seen,montene,montenl,0.9221,0.0057
+P0751.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9962,0.0062
+P0752.jpg,crnn_base_s1,test,seen,Calboral,calbore,0.9967,0.0065
+P0753.jpg,crnn_base_s1,test,unseen,Amlip,ani ip,0.9173,0.0062
+P0754.jpg,crnn_base_s1,test,seen,Calboral,calboree,0.8243,0.0074
+P0755.jpg,crnn_base_s1,test,unseen,folzin,folzin,0.8942,0.007
+P0756.jpg,crnn_base_s1,test,seen,Esprazo,esprazo,0.99,0.0064
+P0757.jpg,crnn_base_s1,test,seen,viset,viseef,0.9102,0.0059
+P0758.jpg,crnn_base_s1,test,seen,Neuro-B,neuro-b,0.9996,0.0063
+P0759.jpg,crnn_base_s1,test,seen,Napa,gerfon,0.8756,0.0057
+P0760.jpg,crnn_base_s1,test,unseen,Cap. Foldin,cap. folzin,0.9342,0.0054
+P0761.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9713,0.0057
+P0762.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9706,0.0056
+P0763.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9462,0.0059
+P0764.jpg,crnn_base_s1,test,seen,Napa,nap a,0.987,0.0061
+P0765.jpg,crnn_base_s1,test,seen,lecor,montenelond,0.9292,0.0076
+P0766.jpg,crnn_base_s1,test,unseen,Revarol,revatol,0.953,0.0061
+P0767.jpg,crnn_base_s1,test,unseen,Gerhinal,ceotrenol,0.9143,0.0063
+P0768.jpg,crnn_base_s1,test,unseen,folzin,folzin,0.9972,0.006
+P0769.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9281,0.0064
+P0770.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9971,0.0081
+P0771.jpg,crnn_base_s1,test,seen,Napa,napa,0.9999,0.0076
+P0772.jpg,crnn_base_s1,test,seen,Calboral,zimax,0.922,0.0058
+P0773.jpg,crnn_base_s1,test,seen,Montene,montene,0.938,0.0075
+P0774.jpg,crnn_base_s1,test,seen,calboral,allygurt,0.9064,0.0061
+P0775.jpg,crnn_base_s1,test,unseen,Folzin,naprosyn,0.9105,0.0059
+P0776.jpg,crnn_base_s1,test,unseen,Plus,plul,0.8475,0.0059
+P0777.jpg,crnn_base_s1,test,seen,Dekalin,dekalin,0.9826,0.0064
+P0778.jpg,crnn_base_s1,test,seen,Zimax,besprazo,0.8076,0.0074
+P0779.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9265,0.0061
+P0780.jpg,crnn_base_s1,test,seen,Calboral,calboxml,0.7842,0.0058
+P0781.jpg,crnn_base_s1,test,seen,Flugal,flugal,0.939,0.0057
+P0782.jpg,crnn_base_s1,test,seen,lecor,lecor,0.6908,0.0062
+P0783.jpg,crnn_base_s1,test,unseen,A-fun,a-flun,0.8144,0.0061
+P0784.jpg,crnn_base_s1,test,unseen,Neuro,p-pitglu,0.7316,0.0062
+P0785.jpg,crnn_base_s1,test,unseen,Amlip,amitip,0.9664,0.0065
+P0786.jpg,crnn_base_s1,test,seen,calboral,calborel,0.9307,0.0064
+P0787.jpg,crnn_base_s1,test,unseen,Folzin,folzin,0.9964,0.0067
+P0788.jpg,crnn_base_s1,test,seen,Nexum,esprizo,0.8891,0.0075
+P0789.jpg,crnn_base_s1,test,unseen,visel,nisel,0.9124,0.0068
+P0790.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9967,0.0059
+P0791.jpg,crnn_base_s1,test,seen,Calboral,gerfon,0.8743,0.0063
+P0792.jpg,crnn_base_s1,test,unseen,Folzin,folzin,0.956,0.0064
+P0793.jpg,crnn_base_s1,test,unseen,epitra,nexum mups,0.9254,0.0058
+P0794.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9069,0.0063
+P0795.jpg,crnn_base_s1,test,seen,Calboral,cimax,0.8882,0.0064
+P0796.jpg,crnn_base_s1,test,seen,Montene,alontene,0.9244,0.0059
+P0797.jpg,crnn_base_s1,test,unseen,Neuro,gcorod,0.9358,0.0081
+P0798.jpg,crnn_base_s1,test,unseen,Ambroy,ambroix,0.8298,0.0065
+P0799.jpg,crnn_base_s1,test,seen,Desolon,derolon,0.9104,0.0077
+P0800.jpg,crnn_base_s1,test,unseen,pel. Desolan,pel. derolon,0.8664,0.0076
+P0801.jpg,crnn_base_s1,test,seen,Barbit,napronsrng,0.772,0.0076
+P0802.jpg,crnn_base_s1,test,seen,Flugal,flugcl,0.981,0.0071
+P0803.jpg,crnn_base_s1,test,seen,Naprox,esprizo,0.8985,0.0059
+P0804.jpg,crnn_base_s1,test,unseen,Neuro,neurr,0.7043,0.0057
+P0805.jpg,crnn_base_s1,test,seen,calboral,calborel,0.9937,0.0059
+P0806.jpg,crnn_base_s1,test,unseen,Arnitip,amitip,0.8518,0.0065
+P0807.jpg,crnn_base_s1,test,unseen,epitra,epita,0.9878,0.006
+P0808.jpg,crnn_base_s1,test,unseen,Folzin,feol zin,0.8347,0.0057
+P0809.jpg,crnn_base_s1,test,seen,Calboral,calborcl,0.9737,0.006
+P0810.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.857,0.0056
+P0811.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9129,0.0059
+P0812.jpg,crnn_base_s1,test,unseen,Linax,zimax,0.9978,0.0055
+P0813.jpg,crnn_base_s1,test,seen,Montene,montene,0.8769,0.0061
+P0814.jpg,crnn_base_s1,test,seen,Microgest,microgert,0.918,0.0076
+P0815.jpg,crnn_base_s1,test,unseen,Revatol,revutol,0.9606,0.0076
+P0816.jpg,crnn_base_s1,test,seen,Calboral,calborel,0.9151,0.0076
+P0817.jpg,crnn_base_s1,test,unseen,Folzin,folzin,0.9183,0.0076
+P0818.jpg,crnn_base_s1,test,seen,Norium,nexum,0.7325,0.0064
+P0819.jpg,crnn_base_s1,test,seen,viset,visel,0.8013,0.0058
+P0820.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9998,0.006
+P0821.jpg,crnn_base_s1,test,seen,Barbit,barbit,0.8619,0.0079
+P0822.jpg,crnn_base_s1,test,unseen,geolan,gcoron,0.8419,0.0069
+P0823.jpg,crnn_base_s1,test,seen,Novelon lite,noveloncite,0.8829,0.0059
+P0824.jpg,crnn_base_s1,test,seen,Seclo,seclo,0.9152,0.0062
+P0825.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9438,0.0062
+P0826.jpg,crnn_base_s1,test,seen,Calbo,calo,0.9983,0.0062
+P0827.jpg,crnn_base_s1,test,seen,Naprox,naprox,0.9985,0.0064
+P0828.jpg,crnn_base_s1,test,seen,Flugal,flugce,0.9016,0.0077
+P0829.jpg,crnn_base_s1,test,seen,Lecor,lecor,0.9243,0.0063
+P0830.jpg,crnn_base_s1,test,seen,Amitip,anitip,0.9807,0.0062
+P0831.jpg,crnn_base_s1,test,unseen,epitra,epitoo,0.7907,0.0061
+P0832.jpg,crnn_base_s1,test,unseen,Folzin,folgin,0.9093,0.0057
+P0833.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9394,0.006
+P0834.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9887,0.0067
+P0835.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9636,0.006
+P0836.jpg,crnn_base_s1,test,seen,Acliz Plus,alizplus,0.8938,0.0073
+P0837.jpg,crnn_base_s1,test,unseen,geolan,geston,0.8921,0.006
+P0838.jpg,crnn_base_s1,test,seen,Fenix-v,ferix-v,0.9991,0.0062
+P0839.jpg,crnn_base_s1,test,seen,Calboral-DX,calboraldx,0.9467,0.0073
+P0840.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9812,0.0067
+P0841.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9926,0.0065
+P0842.jpg,crnn_base_s1,test,unseen,Combicid,combicid,0.8889,0.0061
+P0843.jpg,crnn_base_s1,test,seen,Ointment,ointmnt,0.923,0.0063
+P0844.jpg,crnn_base_s1,test,seen,Rupa,rupa,0.9848,0.0056
+P0845.jpg,crnn_base_s1,test,unseen,Fungidal,fungidal,0.9221,0.007
+P0846.jpg,crnn_base_s1,test,unseen,demelon,derolon,0.9189,0.0062
+P0847.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9091,0.006
+P0848.jpg,crnn_base_s1,test,seen,Flugal,fluugal,0.8394,0.0068
+P0849.jpg,crnn_base_s1,test,seen,Dekalin,dekacin,0.9697,0.0072
+P0850.jpg,crnn_base_s1,test,seen,Lecor,lecox,0.7279,0.0061
+P0851.jpg,crnn_base_s1,test,seen,Amitip,aitip,0.9524,0.0071
+P0852.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9568,0.0069
+P0853.jpg,crnn_base_s1,test,unseen,calcor,calcr,0.8208,0.0071
+P0854.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9919,0.0063
+P0855.jpg,crnn_base_s1,test,unseen,Folzin,folgin,0.968,0.0064
+P0856.jpg,crnn_base_s1,test,seen,Esprazo,esprazo,0.9873,0.006
+P0857.jpg,crnn_base_s1,test,seen,Algin,algin,0.9304,0.0064
+P0858.jpg,crnn_base_s1,test,unseen,Neuro,nelro,0.9981,0.007
+P0859.jpg,crnn_base_s1,test,unseen,Algin Plus,acliz plus,0.8626,0.0067
+P0860.jpg,crnn_base_s1,test,unseen,Gestrenol,geortrenol,0.9064,0.0064
+P0861.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9257,0.0058
+P0862.jpg,crnn_base_s1,test,unseen,Folzin,felzin,0.9148,0.0078
+P0863.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9933,0.0059
+P0864.jpg,crnn_base_s1,test,seen,Algin,algin,0.9308,0.0054
+P0865.jpg,crnn_base_s1,test,seen,zimax,zinax,0.9879,0.0056
+P0866.jpg,crnn_base_s1,test,seen,Montene,montena,0.907,0.0059
+P0867.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9908,0.0076
+P0868.jpg,crnn_base_s1,test,unseen,Gestrenol,gertrenol,0.9501,0.0069
+P0869.jpg,crnn_base_s1,test,seen,Flugal,flugal,0.9806,0.0071
+P0870.jpg,crnn_base_s1,test,seen,Dekalin,dekalin,0.9934,0.0066
+P0871.jpg,crnn_base_s1,test,seen,Naprox,naprox,0.9843,0.0075
+P0872.jpg,crnn_base_s1,test,seen,Lecor,lecoy,0.665,0.0064
+P0873.jpg,crnn_base_s1,test,seen,Seclo,sello,0.9,0.0063
+P0874.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9896,0.0076
+P0875.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9481,0.0061
+P0876.jpg,crnn_base_s1,test,seen,Amitip,aonitip,0.8585,0.0058
+P0877.jpg,crnn_base_s1,test,seen,fenix-v,ferix-v,0.9494,0.006
+P0878.jpg,crnn_base_s1,test,seen,Calboral-DX,calboral-dx,0.9132,0.0079
+P0879.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9784,0.0066
+P0880.jpg,crnn_base_s1,test,unseen,Mups,mups,0.9254,0.006
+P0881.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9573,0.0068
+P0882.jpg,crnn_base_s1,test,seen,zimax,zimax,0.8956,0.0067
+P0883.jpg,crnn_base_s1,test,seen,Montene,montrear,0.8914,0.0057
+P0884.jpg,crnn_base_s1,test,unseen,Gestrenol,gentrenol,0.9522,0.0057
+P0885.jpg,crnn_base_s1,test,seen,gascon,garcon,0.7531,0.0081
+P0886.jpg,crnn_base_s1,test,unseen,demelon,derolon,0.9429,0.0062
+P0887.jpg,crnn_base_s1,test,seen,Naprox,naprox,0.9512,0.0068
+P0888.jpg,crnn_base_s1,test,seen,Esprazo,esprizo,0.8878,0.0065
+P0889.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.9987,0.0056
+P0890.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9929,0.0056
+P0891.jpg,crnn_base_s1,test,seen,Amitip,aritip,0.9958,0.0055
+P0892.jpg,crnn_base_s1,test,unseen,epitra,bpitoa,0.975,0.0073
+P0893.jpg,crnn_base_s1,test,unseen,D Cap,d-cap,0.9799,0.0061
+P0894.jpg,crnn_base_s1,test,seen,Calboral,calborel,0.9166,0.0077
+P0895.jpg,crnn_base_s1,test,unseen,Folzin,folin,0.9855,0.0076
+P0896.jpg,crnn_base_s1,test,seen,Nexe mups,nexum mups,0.9622,0.0077
+P0897.jpg,crnn_base_s1,test,seen,Algin,algin,0.9181,0.0073
+P0898.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9821,0.0059
+P0899.jpg,crnn_base_s1,test,seen,Barbit,barbit,0.9443,0.006
+P0900.jpg,crnn_base_s1,test,seen,gascon,garcon,0.8284,0.0059
+P0901.jpg,crnn_base_s1,test,unseen,Gestrenol,gettrenol,0.8787,0.0056
+P0902.jpg,crnn_base_s1,test,unseen,Normen,normens,0.9013,0.0062
+P0903.jpg,crnn_base_s1,test,unseen,AC PR,acpr,0.9387,0.0067
+P0904.jpg,crnn_base_s1,test,seen,Seclo,seclo,0.9359,0.0079
+P0905.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9923,0.0057
+P0906.jpg,crnn_base_s1,test,seen,Calboral,calborel,0.9348,0.0076
+P0907.jpg,crnn_base_s1,test,seen,Amitip,aitip,0.9918,0.0056
+P0908.jpg,crnn_base_s1,test,unseen,epitra,epitoro,0.8788,0.0063
+P0909.jpg,crnn_base_s1,test,unseen,Folzin,folzin,0.8099,0.0066
+P0910.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9959,0.0077
+P0911.jpg,crnn_base_s1,test,seen,Esprazo,esprazo,0.9102,0.0063
+P0912.jpg,crnn_base_s1,test,seen,Algin,algin,0.9975,0.0066
+P0913.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9988,0.0063
+P0914.jpg,crnn_base_s1,test,unseen,Gestrenol,geotrenol,0.9765,0.0065
+P0915.jpg,crnn_base_s1,test,seen,Desolon,derolon,0.9959,0.0059
+P0916.jpg,crnn_base_s1,test,seen,Seclo,seclo,0.9614,0.006
+P0917.jpg,crnn_base_s1,test,seen,Naprox,naprox,0.9782,0.0078
+P0918.jpg,crnn_base_s1,test,unseen,Neuro,neuro,0.8056,0.0066
+P0919.jpg,crnn_base_s1,test,seen,Calboral,calborul,0.9177,0.0057
+P0920.jpg,crnn_base_s1,test,seen,Amitip,aitip,0.848,0.0055
+P0921.jpg,crnn_base_s1,test,unseen,Epitra,epitra,0.8719,0.0064
+P0922.jpg,crnn_base_s1,test,seen,Flugal,fllgal,0.9903,0.0058
+P0923.jpg,crnn_base_s1,test,seen,Lecor,cecox,0.9049,0.0059
+P0924.jpg,crnn_base_s1,test,unseen,Folzin,folgin,0.9965,0.0065
+P0925.jpg,crnn_base_s1,test,seen,Calboral,calborel,0.9267,0.0062
+P0926.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9582,0.0058
+P0927.jpg,crnn_base_s1,test,seen,Algin,algin,0.8886,0.0066
+P0928.jpg,crnn_base_s1,test,unseen,Neuro,nero,0.9965,0.0077
+P0929.jpg,crnn_base_s1,test,unseen,Gestrenol,geotrenof,0.8404,0.0073
+P0930.jpg,crnn_base_s1,test,seen,Fenix-v,ferix-v,0.8238,0.0063
+P0931.jpg,crnn_base_s1,test,seen,Calboral DX,calborel-dx,0.928,0.0075
+P0932.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9922,0.0078
+P0933.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9873,0.0061
+P0934.jpg,crnn_base_s1,test,unseen,Bukof,barlbif,0.84,0.0068
+P0935.jpg,crnn_base_s1,test,seen,Microgest,microget,0.9033,0.0072
+P0936.jpg,crnn_base_s1,test,unseen,Folzin,foolzin,0.8043,0.0062
+P0937.jpg,crnn_base_s1,test,seen,calboral,calboral,0.9205,0.006
+P0938.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.891,0.0076
+P0939.jpg,crnn_base_s1,test,seen,Algin,algin,0.9764,0.0061
+P0940.jpg,crnn_base_s1,test,unseen,Neuro,neero,0.9691,0.0068
+P0941.jpg,crnn_base_s1,test,seen,Acliz Plus,aclizplus,0.925,0.0079
+P0942.jpg,crnn_base_s1,test,unseen,geolan,georon,0.8746,0.0073
+P0943.jpg,crnn_base_s1,test,unseen,demelon,derocon,0.9536,0.0061
+P0944.jpg,crnn_base_s1,test,seen,Flugal,flugal,0.9446,0.0057
+P0945.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9851,0.006
+P0946.jpg,crnn_base_s1,test,seen,Naprox,naprox,0.9541,0.0059
+P0947.jpg,crnn_base_s1,test,seen,Neuro B,neuro b,0.8641,0.0068
+P0948.jpg,crnn_base_s1,test,seen,calboral,calborel,0.9696,0.0061
+P0949.jpg,crnn_base_s1,test,unseen,Epitra,fepitri,0.9059,0.0067
+P0950.jpg,crnn_base_s1,test,seen,Amitip,anitip,0.9295,0.0063
+P0951.jpg,crnn_base_s1,test,unseen,Fenix,fevrix,0.8751,0.0063
+P0952.jpg,crnn_base_s1,test,seen,Calboral-DX,calboral-dx,0.9879,0.0076
+P0953.jpg,crnn_base_s1,test,seen,Esprazo,esprazo,0.9381,0.0061
+P0954.jpg,crnn_base_s1,test,seen,Algin,algin,0.9971,0.006
+P0955.jpg,crnn_base_s1,test,seen,Neuro-B,neuro-b,0.9985,0.0076
+P0956.jpg,crnn_base_s1,test,unseen,?icrogent,microgut,0.9042,0.0073
+P0957.jpg,crnn_base_s1,test,unseen,Nystat,nustat,0.8683,0.0066
+P0958.jpg,crnn_base_s1,test,seen,ESCilex,sefa,0.8526,0.0059
+P0959.jpg,crnn_base_s1,test,seen,Escilex,eslilex,0.927,0.0063
+P0960.jpg,crnn_base_s1,test,seen,Tryptin,tryptin,0.8527,0.0058
+P0961.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9957,0.0059
+P0962.jpg,crnn_base_s1,test,seen,Xyril,xyril,0.9509,0.0078
+P0963.jpg,crnn_base_s1,test,unseen,Cantilid,caticid,0.9085,0.0062
+P0964.jpg,crnn_base_s1,test,seen,calboral,lulizof lan,0.7904,0.0064
+P0965.jpg,crnn_base_s1,test,unseen,Farofew,feropen,0.9078,0.006
+P0966.jpg,crnn_base_s1,test,unseen,Malucan,m-lucas,0.9901,0.0076
+P0967.jpg,crnn_base_s1,test,seen,Esprazo,propmmof,0.8292,0.0068
+P0968.jpg,crnn_base_s1,test,seen,reelife,reelufa,0.7835,0.0071
+P0969.jpg,crnn_base_s1,test,unseen,lufilox,lfilox,0.812,0.0058
+P0970.jpg,crnn_base_s1,test,seen,Avolac,auolac,0.923,0.006
+P0971.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9995,0.0066
+P0972.jpg,crnn_base_s1,test,unseen,Deuxil,devixil,0.9999,0.0058
+P0973.jpg,crnn_base_s1,test,unseen,Nystat,nstat,0.8857,0.0066
+P0974.jpg,crnn_base_s1,test,unseen,Setra,sefr,0.9048,0.0077
+P0975.jpg,crnn_base_s1,test,seen,Escilex,eslilex,0.8523,0.0065
+P0976.jpg,crnn_base_s1,test,seen,Tryptin,typtin,0.9071,0.0064
+P0977.jpg,crnn_base_s1,test,seen,Nexum,nexum,0.9981,0.008
+P0978.jpg,crnn_base_s1,test,seen,Don A,dona,0.996,0.0063
+P0979.jpg,crnn_base_s1,test,seen,Xinc,xinc,0.9993,0.0068
+P0980.jpg,crnn_base_s1,test,unseen,Zovia,tonsic,0.8107,0.0054
+P0981.jpg,crnn_base_s1,test,seen,Zymet Pro,zymeffro,0.8599,0.0063
+P0982.jpg,crnn_base_s1,test,seen,algin,al giv,0.8635,0.0057
+P0983.jpg,crnn_base_s1,test,seen,Paloxi,pelox,0.8052,0.0061
+P0984.jpg,crnn_base_s1,test,seen,finix,finx,0.9957,0.0059
+P0985.jpg,crnn_base_s1,test,seen,cefotil,cefotil,0.8794,0.0068
+P0986.jpg,crnn_base_s1,test,seen,FLAMEX,flamex,0.9294,0.0072
+P0987.jpg,crnn_base_s1,test,unseen,Bilon,bilom,0.9543,0.0065
+P0988.jpg,crnn_base_s1,test,seen,sergel,sege,0.9555,0.0082
+P0989.jpg,crnn_base_s1,test,unseen,Bartrocin,bactrocin,0.9153,0.0081
+P0990.jpg,crnn_base_s1,test,seen,ointment,oinlment,0.9599,0.007
+P0991.jpg,crnn_base_s1,test,unseen,viodin,viadin,0.98,0.0065
+P0992.jpg,crnn_base_s1,test,unseen,mouthwash,manfheuusr,0.8274,0.0058
+P0993.jpg,crnn_base_s1,test,seen,Bislol,biscor,0.8826,0.0072
+P0994.jpg,crnn_base_s1,test,seen,Ecosprin,ecoin,0.8766,0.0076
+P0995.jpg,crnn_base_s1,test,unseen,zithrox,zilaox,0.879,0.0063
+P0996.jpg,crnn_base_s1,test,seen,m-lucas,m-lucas,0.999,0.0058
+P0997.jpg,crnn_base_s1,test,unseen,Dophylin,dophyllne,0.8628,0.0076
+P0998.jpg,crnn_base_s1,test,seen,Neuroxen,neroxen,0.8637,0.0063
+P0999.jpg,crnn_base_s1,test,seen,sergel,prefeta,0.8724,0.0075
+P1000.jpg,crnn_base_s1,test,unseen,celebrex,calboral dx,0.9169,0.0072
+P1001.jpg,crnn_base_s1,test,unseen,Fusid,fsid,0.9116,0.0061
+P1002.jpg,crnn_base_s1,test,seen,Vildamet,vildamef,0.95,0.0065
+P1003.jpg,crnn_base_s1,test,unseen,Emazid,enazid,0.9895,0.007
+P1004.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9124,0.0064
+P1005.jpg,crnn_base_s1,test,seen,algin,balt,0.6477,0.0071
+P1006.jpg,crnn_base_s1,test,unseen,gaviflux,canddcs,0.791,0.0068
+P1007.jpg,crnn_base_s1,test,seen,uliv,uliv,0.9938,0.0063
+P1008.jpg,crnn_base_s1,test,unseen,prolix,prolbyio,0.8218,0.006
+P1009.jpg,crnn_base_s1,test,seen,Zymet,zymef,0.9611,0.0071
+P1010.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9565,0.0065
+P1011.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.9209,0.0065
+P1012.jpg,crnn_base_s1,test,unseen,gaviflux,caviffax,0.8153,0.0071
+P1013.jpg,crnn_base_s1,test,unseen,Bislol 5,biscor 5,0.9731,0.0056
+P1014.jpg,crnn_base_s1,test,seen,M-lucas,m-lucas,0.9994,0.0058
+P1015.jpg,crnn_base_s1,test,seen,ginoba,ginoa,0.9398,0.0075
+P1016.jpg,crnn_base_s1,test,unseen,moxilin,moxilin,0.8521,0.0063
+P1017.jpg,crnn_base_s1,test,seen,vergon,vergon,0.8694,0.0062
+P1018.jpg,crnn_base_s1,test,unseen,Denixil,deixil,0.8933,0.0057
+P1019.jpg,crnn_base_s1,test,seen,m-lucas,alodic,0.9237,0.0058
+P1020.jpg,crnn_base_s1,test,unseen,viglimet,vigfimef,0.9017,0.0075
+P1021.jpg,crnn_base_s1,test,seen,Emlidus,emlidus,0.9567,0.0076
+P1022.jpg,crnn_base_s1,test,unseen,nutrifil,xufifil,0.9116,0.0071
+P1023.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9457,0.0059
+P1024.jpg,crnn_base_s1,test,unseen,Escolex,escilex,0.9364,0.0075
+P1025.jpg,crnn_base_s1,test,seen,Revocit,revocit,0.945,0.0063
+P1026.jpg,crnn_base_s1,test,unseen,Coralcal,coralcal,0.8563,0.0059
+P1027.jpg,crnn_base_s1,test,seen,maxpro,maxpro,0.9593,0.0069
+P1028.jpg,crnn_base_s1,test,seen,Neuroxen,neuronen,0.7491,0.0074
+P1029.jpg,crnn_base_s1,test,unseen,drise,drase,0.9223,0.006
+P1030.jpg,crnn_base_s1,test,seen,m-lucas,m-lucas,0.9697,0.007
+P1031.jpg,crnn_base_s1,test,seen,doxoven,doxoven,0.993,0.0073
+P1032.jpg,crnn_base_s1,test,seen,don A,don a,0.9819,0.0058
+P1033.jpg,crnn_base_s1,test,seen,Xinc,xinc,0.9998,0.0065
+P1034.jpg,crnn_base_s1,test,seen,Xyril,xyril,0.9609,0.0077
+P1035.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9872,0.006
+P1036.jpg,crnn_base_s1,test,seen,Revocit,revcit,0.9978,0.0059
+P1037.jpg,crnn_base_s1,test,seen,ostocal,ostocal,0.8358,0.0068
+P1038.jpg,crnn_base_s1,test,seen,maxpro,mexpro,0.9383,0.0062
+P1039.jpg,crnn_base_s1,test,seen,Algin,algyn,0.9116,0.0061
+P1040.jpg,crnn_base_s1,test,seen,uliv,ueliv,0.7618,0.0079
+P1041.jpg,crnn_base_s1,test,unseen,prolix,proly,0.9311,0.0067
+P1042.jpg,crnn_base_s1,test,seen,Zymet,zymef,0.9756,0.0061
+P1043.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9202,0.007
+P1044.jpg,crnn_base_s1,test,unseen,Denixil,deixil,0.9731,0.0075
+P1045.jpg,crnn_base_s1,test,unseen,gaviflux,cavitax,0.9112,0.0058
+P1046.jpg,crnn_base_s1,test,seen,nameton,namefon,0.8803,0.0063
+P1047.jpg,crnn_base_s1,test,seen,don A,rosiffex,0.9008,0.0063
+P1048.jpg,crnn_base_s1,test,seen,neuroxen,neuroxen,0.9982,0.0067
+P1049.jpg,crnn_base_s1,test,seen,doxoven,vallal,0.8939,0.007
+P1050.jpg,crnn_base_s1,test,seen,Bislol,biscar,0.8868,0.0062
+P1051.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9082,0.0058
+P1052.jpg,crnn_base_s1,test,seen,Escilex,eslilex,0.9916,0.0058
+P1053.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.9991,0.0061
+P1054.jpg,crnn_base_s1,test,unseen,Folita 5,tolia 5,0.8977,0.007
+P1055.jpg,crnn_base_s1,test,seen,Barbit,rarbst,0.7168,0.0058
+P1056.jpg,crnn_base_s1,test,unseen,Pregmos,preymos,0.9265,0.0057
+P1057.jpg,crnn_base_s1,test,unseen,progest,prosest,0.7962,0.0074
+P1058.jpg,crnn_base_s1,test,seen,algin,algin,0.9462,0.0071
+P1059.jpg,crnn_base_s1,test,seen,nexum,amcarf,0.723,0.007
+P1060.jpg,crnn_base_s1,test,seen,algin,algin,0.8952,0.0058
+P1061.jpg,crnn_base_s1,test,seen,Asynta,asynta,0.8842,0.0055
+P1062.jpg,crnn_base_s1,test,unseen,napro,natro,0.8144,0.007
+P1063.jpg,crnn_base_s1,test,seen,neuroxen,neuoxen,0.8974,0.0079
+P1064.jpg,crnn_base_s1,test,seen,mig,taig,0.5713,0.0061
+P1065.jpg,crnn_base_s1,test,seen,arth,ara,0.9575,0.0061
+P1066.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.968,0.0059
+P1067.jpg,crnn_base_s1,test,unseen,zithrox,zytrox,0.893,0.0057
+P1068.jpg,crnn_base_s1,test,seen,m-lucas,m-lucas,0.9776,0.0071
+P1069.jpg,crnn_base_s1,test,seen,Cortan,cortan,0.9457,0.007
+P1070.jpg,crnn_base_s1,test,seen,Fenadin,fenain,0.8883,0.0071
+P1071.jpg,crnn_base_s1,test,unseen,combicid,cofcid,0.9657,0.0059
+P1072.jpg,crnn_base_s1,test,seen,nexum,nexum,0.8835,0.0058
+P1073.jpg,crnn_base_s1,test,unseen,Fusid,fesid,0.9719,0.0069
+P1074.jpg,crnn_base_s1,test,seen,neuroxen,neuroen,0.8853,0.006
+P1075.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9602,0.0074
+P1076.jpg,crnn_base_s1,test,seen,mig,meig,0.9678,0.0069
+P1077.jpg,crnn_base_s1,test,unseen,methomol,merhomof,0.8847,0.0057
+P1078.jpg,crnn_base_s1,test,unseen,Neugalin,nerpelin,0.872,0.0075
+P1079.jpg,crnn_base_s1,test,seen,Dexter,dexteer,0.9016,0.0061
+P1080.jpg,crnn_base_s1,test,unseen,Flexi,flexi,0.9882,0.0064
+P1081.jpg,crnn_base_s1,test,seen,m-lucas,relunfn,0.9821,0.0061
+P1082.jpg,crnn_base_s1,test,seen,arth,arh,0.9821,0.0069
+P1083.jpg,crnn_base_s1,test,seen,neuroxen,neuroxeo,0.6603,0.0058
+P1084.jpg,crnn_base_s1,test,unseen,nabumet,natumef,0.9032,0.0066
+P1085.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9868,0.0056
+P1086.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.9913,0.0061
+P1087.jpg,crnn_base_s1,test,seen,Dexter,infete,0.7744,0.0077
+P1088.jpg,crnn_base_s1,test,unseen,folive,folive,0.9444,0.0095
+P1089.jpg,crnn_base_s1,test,unseen,nystat,nustt,0.8592,0.007
+P1090.jpg,crnn_base_s1,test,seen,Zymef,zywmef pro,0.7882,0.0074
+P1091.jpg,crnn_base_s1,test,seen,Dexter,dexter,0.9763,0.0076
+P1092.jpg,crnn_base_s1,test,seen,Escilex,esllex,0.8863,0.0076
+P1093.jpg,crnn_base_s1,test,seen,Asynta,asymta,0.9479,0.0078
+P1094.jpg,crnn_base_s1,test,seen,Beklo,bekl60,0.7075,0.0076
+P1095.jpg,crnn_base_s1,test,seen,neuroxen,neuroxen,0.9996,0.0057
+P1096.jpg,crnn_base_s1,test,seen,Napa,halboral dx,0.856,0.0064
+P1097.jpg,crnn_base_s1,test,seen,Zimax,reentn,0.853,0.0056
+P1098.jpg,crnn_base_s1,test,seen,Dexter,dextrer,0.9456,0.0057
+P1099.jpg,crnn_base_s1,test,unseen,Denixil,devixil,0.9373,0.0061
+P1100.jpg,crnn_base_s1,test,seen,mig,mig,0.7681,0.0057
+P1101.jpg,crnn_base_s1,test,unseen,Folzin,cap. folzin,0.8774,0.0076
+P1102.jpg,crnn_base_s1,test,seen,Calboral,calboral,0.9915,0.0058
+P1103.jpg,crnn_base_s1,test,seen,Nexe Mups,nexum mups,0.9825,0.0082
+P1104.jpg,crnn_base_s1,test,seen,Neuro B,neuro-b,0.9489,0.0064
+P1105.jpg,crnn_base_s1,test,seen,Napa,napa,0.8775,0.0079
+P1106.jpg,crnn_base_s1,test,seen,Zimax,zimao,0.9646,0.0064
+P1107.jpg,crnn_base_s1,test,seen,Montelon,montenelond,0.9256,0.0079
+P1108.jpg,crnn_base_s1,test,unseen,Revital,revatol,0.9383,0.006
+P1109.jpg,crnn_base_s1,test,unseen,gestrenol,cotrenol,0.8719,0.0072
+P1110.jpg,crnn_base_s1,test,seen,maxrin,marin d .4,0.7832,0.0059
+P1111.jpg,crnn_base_s1,test,unseen,Bislol 5,biscor 5,0.994,0.0077
+P1112.jpg,crnn_base_s1,test,seen,neurolin,neurolin 50,0.9433,0.0066
+P1113.jpg,crnn_base_s1,test,seen,neuroxen,neuroxen,0.976,0.008
+P1114.jpg,crnn_base_s1,test,unseen,Denixil,devixil 0.5,0.8495,0.0082
+P1115.jpg,crnn_base_s1,test,unseen,Lubilax,lwbtilex 24,0.7821,0.0064
