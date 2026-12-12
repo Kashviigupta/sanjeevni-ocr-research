@@ -1,0 +1,447 @@
+image_id,model,split,slice,ref,pred,confidence,seconds
+P5133.jpg,trocr_base_handwritten,val,seen,becobion,beeobion .,,11.0769
+P5134.jpg,trocr_base_handwritten,val,seen,voxbone,voxbone .,,5.0521
+P5135.jpg,trocr_base_handwritten,val,seen,loba-g,lobacco,,4.3766
+P5136.jpg,trocr_base_handwritten,val,seen,nexe mups,noxe mups .,,6.8656
+P5137.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.9657
+P5138.jpg,trocr_base_handwritten,val,seen,nexe,nexc.,,4.0981
+P5139.jpg,trocr_base_handwritten,val,seen,rolac,rolace,,3.9436
+P5140.jpg,trocr_base_handwritten,val,seen,xamic,wharmie .,,5.6259
+P5141.jpg,trocr_base_handwritten,val,seen,emistat,exhibitment,,5.8198
+P5142.jpg,trocr_base_handwritten,val,seen,metro,prietyo,,7.1742
+P5143.jpg,trocr_base_handwritten,val,unseen,paveset,poneset .,,5.2725
+P5144.jpg,trocr_base_handwritten,val,seen,glysup,city-cup,,4.1654
+P5145.jpg,trocr_base_handwritten,val,seen,nexe mups,nex-e maps .,,7.2606
+P5146.jpg,trocr_base_handwritten,val,seen,napa one,napa one,,3.8988
+P5147.jpg,trocr_base_handwritten,val,seen,norium,nordium,,3.7266
+P5148.jpg,trocr_base_handwritten,val,seen,fexo,foxo,,3.3761
+P5149.jpg,trocr_base_handwritten,val,unseen,valix CR,vanker,,3.4347
+P5150.jpg,trocr_base_handwritten,val,unseen,mofigut,motight,,2.8149
+P5151.jpg,trocr_base_handwritten,val,seen,clavutil,clavutil,,4.1434
+P5152.jpg,trocr_base_handwritten,val,seen,k2cal,kzcal,,3.9892
+P5153.jpg,trocr_base_handwritten,val,seen,texit,texout .,,4.4754
+P5154.jpg,trocr_base_handwritten,val,seen,texit,texit .,,4.989
+P5155.jpg,trocr_base_handwritten,val,seen,xinc,xinc .,,4.7248
+P5156.jpg,trocr_base_handwritten,val,unseen,esonix,esonix .,,4.2641
+P5157.jpg,trocr_base_handwritten,val,seen,torax,tork,,3.6503
+P5158.jpg,trocr_base_handwritten,val,seen,fixgut,fixquet,,3.5909
+P5159.jpg,trocr_base_handwritten,val,unseen,alix,"offs """,,4.2718
+P5160.jpg,trocr_base_handwritten,val,seen,ceevit,ceerit .,,8.0662
+P5161.jpg,trocr_base_handwritten,val,seen,lactomore,laetomore .,,6.2039
+P5162.jpg,trocr_base_handwritten,val,unseen,relentus,relentus .,,5.1496
+P5163.jpg,trocr_base_handwritten,val,seen,texit,rexit,,3.6232
+P5164.jpg,trocr_base_handwritten,val,seen,doxiva,doxiva,,4.2208
+P5165.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,4.4062
+P5166.jpg,trocr_base_handwritten,val,seen,ambrox,ambrox,,4.7034
+P5167.jpg,trocr_base_handwritten,val,seen,esmax,esmax,,4.1422
+P5168.jpg,trocr_base_handwritten,val,seen,napa,napel,,5.1803
+P5169.jpg,trocr_base_handwritten,val,seen,vasco,vasco,,4.27
+P5170.jpg,trocr_base_handwritten,val,seen,texit,texit .,,4.6181
+P5171.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,3.7745
+P5172.jpg,trocr_base_handwritten,val,seen,ambrox,Ambago,,3.9044
+P5173.jpg,trocr_base_handwritten,val,seen,esmax,fishwork,,3.9616
+P5174.jpg,trocr_base_handwritten,val,seen,texit,texit .,,4.5749
+P5175.jpg,trocr_base_handwritten,val,unseen,maxdol,mend of,,4.4059
+P5176.jpg,trocr_base_handwritten,val,unseen,fexocon,hexocon .,,4.5461
+P5177.jpg,trocr_base_handwritten,val,unseen,axon,faxon .,,4.5036
+P5178.jpg,trocr_base_handwritten,val,seen,diet,diet .,,4.8551
+P5179.jpg,trocr_base_handwritten,val,seen,pronex mups,promex mups,,5.6321
+P5180.jpg,trocr_base_handwritten,val,seen,torax,torax,,4.2269
+P5181.jpg,trocr_base_handwritten,val,seen,fixgut,fixgyful,,4.8094
+P5182.jpg,trocr_base_handwritten,val,seen,lactomore,lactonne .,,5.3661
+P5183.jpg,trocr_base_handwritten,val,seen,fuclav,fuelaw .,,4.9944
+P5184.jpg,trocr_base_handwritten,val,seen,phylopen,phylopen .,,7.2874
+P5185.jpg,trocr_base_handwritten,val,seen,emep,emep,,5.7531
+P5186.jpg,trocr_base_handwritten,val,seen,torax,torax .,,4.1709
+P5187.jpg,trocr_base_handwritten,val,unseen,dmiden,omideon .,,4.9622
+P5188.jpg,trocr_base_handwritten,val,seen,diet,diet .,,3.8585
+P5189.jpg,trocr_base_handwritten,val,unseen,liquid,lignid,,3.6175
+P5190.jpg,trocr_base_handwritten,val,seen,ornopain,ommodination,,3.3363
+P5191.jpg,trocr_base_handwritten,val,seen,solupred,solmpred,,3.6532
+P5192.jpg,trocr_base_handwritten,val,unseen,premac,pnemae,,3.7816
+P5193.jpg,trocr_base_handwritten,val,unseen,migo,migo,,2.8912
+P5194.jpg,trocr_base_handwritten,val,seen,becobion,beeobion .,,4.4169
+P5195.jpg,trocr_base_handwritten,val,seen,voxbone,voxborn .,,3.7503
+P5196.jpg,trocr_base_handwritten,val,seen,loba-g,loba-in.,,4.4649
+P5197.jpg,trocr_base_handwritten,val,seen,nexe mups,nicke mups,,3.1743
+P5198.jpg,trocr_base_handwritten,val,unseen,flacol,flacol,,2.9354
+P5199.jpg,trocr_base_handwritten,val,seen,nexe mups,wexe mups,,3.8136
+P5200.jpg,trocr_base_handwritten,val,seen,torax,torax .,,3.8535
+P5201.jpg,trocr_base_handwritten,val,unseen,axon,axum .,,4.6146
+P5202.jpg,trocr_base_handwritten,val,seen,flamyd,flarnyd,,4.6161
+P5203.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.2273
+P5204.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.6641
+P5205.jpg,trocr_base_handwritten,val,seen,roclav,rochev .,,4.3427
+P5206.jpg,trocr_base_handwritten,val,unseen,cabetool,cabetool .,,6.279
+P5207.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,4.1861
+P5208.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,4.1861
+P5209.jpg,trocr_base_handwritten,val,seen,nalbun 2,nalburn-,,5.2389
+P5210.jpg,trocr_base_handwritten,val,seen,vergon,vengers,,3.8253
+P5211.jpg,trocr_base_handwritten,val,seen,roxadex,roxadex .,,4.9954
+P5212.jpg,trocr_base_handwritten,val,seen,algin,algios .,,4.1466
+P5213.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.9064
+P5214.jpg,trocr_base_handwritten,val,seen,microgest,microgest,,4.1883
+P5215.jpg,trocr_base_handwritten,val,unseen,merrobe,meyerobue .,,5.1633
+P5216.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.0196
+P5217.jpg,trocr_base_handwritten,val,seen,exium,excium .,,3.5251
+P5218.jpg,trocr_base_handwritten,val,seen,torax,tojax,,3.2607
+P5219.jpg,trocr_base_handwritten,val,seen,emistat,emistact,,3.1808
+P5220.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex .,,4.321
+P5221.jpg,trocr_base_handwritten,val,seen,oricef,price of,,2.7164
+P5222.jpg,trocr_base_handwritten,val,seen,voltalin,voltulin,,2.5535
+P5223.jpg,trocr_base_handwritten,val,unseen,faropen,fanopen .,,2.9179
+P5224.jpg,trocr_base_handwritten,val,seen,esoral,esoral,,2.682
+P5225.jpg,trocr_base_handwritten,val,unseen,rosv,rosy,,3.0657
+P5226.jpg,trocr_base_handwritten,val,unseen,fenisen,fenigen .,,3.9771
+P5227.jpg,trocr_base_handwritten,val,seen,napa,napa,,3.4805
+P5228.jpg,trocr_base_handwritten,val,seen,nexe mups,nesue Mups,,4.6026
+P5229.jpg,trocr_base_handwritten,val,unseen,pase,page,,3.3146
+P5230.jpg,trocr_base_handwritten,val,seen,diet,"diet ,",,4.3477
+P5231.jpg,trocr_base_handwritten,val,unseen,liquid,liquetel,,4.694
+P5232.jpg,trocr_base_handwritten,val,seen,afix,afix,,3.6722
+P5233.jpg,trocr_base_handwritten,val,seen,phylopen,phylogen .,,4.4976
+P5234.jpg,trocr_base_handwritten,val,seen,torax,torux .,,3.9879
+P5235.jpg,trocr_base_handwritten,val,unseen,lanso max,lansomeux,,4.5938
+P5236.jpg,trocr_base_handwritten,val,seen,fixgut,fixeyout .,,4.6655
+P5237.jpg,trocr_base_handwritten,val,unseen,rechnol,pectin of,,3.9379
+P5238.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.255
+P5239.jpg,trocr_base_handwritten,val,unseen,novonil,novotnik,,4.0488
+P5240.jpg,trocr_base_handwritten,val,seen,voltalin,voffeelin .,,4.4431
+P5241.jpg,trocr_base_handwritten,val,seen,fixgut,fixight,,3.5407
+P5242.jpg,trocr_base_handwritten,val,unseen,milam,milam .,,4.0958
+P5243.jpg,trocr_base_handwritten,val,seen,supp,supp,,2.972
+P5244.jpg,trocr_base_handwritten,val,unseen,dextac,dextac,,4.4802
+P5245.jpg,trocr_base_handwritten,val,seen,nexe mups,Nexe Mufo,,6.0719
+P5246.jpg,trocr_base_handwritten,val,unseen,blomen,phornen .,,4.6006
+P5247.jpg,trocr_base_handwritten,val,seen,roclav,"ru"" recall .",,4.4138
+P5248.jpg,trocr_base_handwritten,val,seen,roclav,rocean,,3.5135
+P5249.jpg,trocr_base_handwritten,val,seen,nexe,nexage,,3.5999
+P5250.jpg,trocr_base_handwritten,val,seen,esmax,esmonex,,4.2808
+P5251.jpg,trocr_base_handwritten,val,seen,todol,to fol-,,4.1066
+P5252.jpg,trocr_base_handwritten,val,seen,nexe mups,nexe mups,,4.5146
+P5253.jpg,trocr_base_handwritten,val,seen,myolax,myadays,,3.7254
+P5254.jpg,trocr_base_handwritten,val,seen,xinc b,xime 13,,4.1375
+P5255.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.5625
+P5256.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.4389
+P5257.jpg,trocr_base_handwritten,val,seen,esmax,esmax,,4.1043
+P5258.jpg,trocr_base_handwritten,val,unseen,maxdol,maxday,,3.3592
+P5259.jpg,trocr_base_handwritten,val,seen,flamyd,flamyd,,4.1561
+P5260.jpg,trocr_base_handwritten,val,unseen,lansomax,lansomax .,,5.7597
+P5261.jpg,trocr_base_handwritten,val,seen,toradolin,posudolin .,,4.8011
+P5262.jpg,trocr_base_handwritten,val,seen,omidon,omidos,,4.1444
+P5263.jpg,trocr_base_handwritten,val,unseen,ratnol,ratin of,,4.1198
+P5264.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.1454
+P5265.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex .,,5.1179
+P5266.jpg,trocr_base_handwritten,val,seen,voltalin,voltulin,,3.5204
+P5267.jpg,trocr_base_handwritten,val,seen,supp,supp,,3.0614
+P5268.jpg,trocr_base_handwritten,val,seen,diet,diet,,3.7002
+P5269.jpg,trocr_base_handwritten,val,unseen,liquid,ligend,,4.3428
+P5270.jpg,trocr_base_handwritten,val,unseen,etorac,etomspace .,,5.7825
+P5271.jpg,trocr_base_handwritten,val,seen,nexe mups,Neyore Mupps,,6.2192
+P5272.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,4.2636
+P5273.jpg,trocr_base_handwritten,val,unseen,gascon,gascon .,,4.5116
+P5274.jpg,trocr_base_handwritten,val,seen,xinc b,xime to,,5.7998
+P5275.jpg,trocr_base_handwritten,val,seen,Rivotril,revofsil .,,6.5458
+P5276.jpg,trocr_base_handwritten,val,unseen,furonaaf,fuzzoon of,,5.9094
+P5277.jpg,trocr_base_handwritten,val,unseen,flurif,flexif,,4.8278
+P5278.jpg,trocr_base_handwritten,val,seen,metro,metno,,3.987
+P5279.jpg,trocr_base_handwritten,val,unseen,esomix,essomix,,5.0661
+P5280.jpg,trocr_base_handwritten,val,seen,indo,indo,,5.8458
+P5281.jpg,trocr_base_handwritten,val,seen,nexe mups,Nexe pumps,,6.543
+P5282.jpg,trocr_base_handwritten,val,seen,roclav,roclaw .,,4.6962
+P5283.jpg,trocr_base_handwritten,val,unseen,flemex,fleumero,,4.3595
+P5284.jpg,trocr_base_handwritten,val,seen,roclav,rocean,,3.7322
+P5285.jpg,trocr_base_handwritten,val,seen,nexe,nexure,,3.7688
+P5286.jpg,trocr_base_handwritten,val,seen,rolac,roleic,,3.9659
+P5287.jpg,trocr_base_handwritten,val,unseen,progut,progut .,,5.1999
+P5288.jpg,trocr_base_handwritten,val,seen,axim cv,aximeter .,,4.6868
+P5289.jpg,trocr_base_handwritten,val,seen,asynta,asynta,,4.7319
+P5290.jpg,trocr_base_handwritten,val,unseen,temo,temn .,,4.7214
+P5291.jpg,trocr_base_handwritten,val,unseen,glinta,glinta,,4.7174
+P5292.jpg,trocr_base_handwritten,val,unseen,montelon,montelon,,4.6197
+P5293.jpg,trocr_base_handwritten,val,unseen,ketoflax,kefvelar,,5.2333
+P5294.jpg,trocr_base_handwritten,val,seen,filmet,filmet .,,4.7368
+P5295.jpg,trocr_base_handwritten,val,unseen,dextac,dexeter,,4.9871
+P5296.jpg,trocr_base_handwritten,val,unseen,apuldon,appulsion,,4.6445
+P5297.jpg,trocr_base_handwritten,val,unseen,etorac,efforcac,,5.0205
+P5298.jpg,trocr_base_handwritten,val,seen,emep,emep,,4.0743
+P5299.jpg,trocr_base_handwritten,val,seen,torax,torux,,3.9356
+P5300.jpg,trocr_base_handwritten,val,unseen,rectinol,pettin of,,6.4035
+P5301.jpg,trocr_base_handwritten,val,seen,texit,texit .,,4.3963
+P5302.jpg,trocr_base_handwritten,val,unseen,nuloc,nuloc .,,4.1132
+P5303.jpg,trocr_base_handwritten,val,unseen,maxdol,maxclop,,3.3229
+P5304.jpg,trocr_base_handwritten,val,seen,afix,afix,,2.8844
+P5305.jpg,trocr_base_handwritten,val,seen,ceevit,ceenit .,,3.8621
+P5306.jpg,trocr_base_handwritten,val,unseen,ostocal,ostoend,,3.2365
+P5307.jpg,trocr_base_handwritten,val,seen,nexe mups,nexxemumps .,,4.4492
+P5308.jpg,trocr_base_handwritten,val,seen,napa,nopa,,2.8939
+P5309.jpg,trocr_base_handwritten,val,seen,rolac,rolac,,2.7384
+P5310.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,2.7737
+P5311.jpg,trocr_base_handwritten,val,unseen,algecal,algecal,,3.1024
+P5312.jpg,trocr_base_handwritten,val,unseen,viset,viset .,,3.3212
+P5313.jpg,trocr_base_handwritten,val,seen,myolax,myorax,,3.271
+P5314.jpg,trocr_base_handwritten,val,seen,nexe,nexie .,,3.2397
+P5315.jpg,trocr_base_handwritten,val,unseen,pase,pose,,2.2061
+P5316.jpg,trocr_base_handwritten,val,unseen,prechery,prechery,,2.5616
+P5317.jpg,trocr_base_handwritten,val,seen,moxigram,moxigram .,,3.6746
+P5318.jpg,trocr_base_handwritten,val,seen,montene,montene,,2.6101
+P5319.jpg,trocr_base_handwritten,val,seen,fexo,fexo,,3.2167
+P5320.jpg,trocr_base_handwritten,val,seen,nexe mups,nexe maps,,3.6102
+P5321.jpg,trocr_base_handwritten,val,seen,texit,texit .,,6.1276
+P5322.jpg,trocr_base_handwritten,val,seen,texit,texit .,,5.5001
+P5323.jpg,trocr_base_handwritten,val,seen,flamyd,flamyd,,4.7104
+P5324.jpg,trocr_base_handwritten,val,seen,purisal,purrisal,,5.6952
+P5325.jpg,trocr_base_handwritten,val,seen,tofen,tofen .,,5.0971
+P5326.jpg,trocr_base_handwritten,val,unseen,toxit,text,,2.9619
+P5327.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,4.5719
+P5328.jpg,trocr_base_handwritten,val,seen,monfast,mon fast,,3.7502
+P5329.jpg,trocr_base_handwritten,val,seen,texit,text,,3.6918
+P5330.jpg,trocr_base_handwritten,val,seen,purisal,pursical,,7.3061
+P5331.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,5.5411
+P5332.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,4.8033
+P5333.jpg,trocr_base_handwritten,val,seen,napa,napa,,4.122
+P5334.jpg,trocr_base_handwritten,val,unseen,Macrobac,macrobac,,4.4599
+P5335.jpg,trocr_base_handwritten,val,seen,nexe mups,please mumps,,4.5766
+P5336.jpg,trocr_base_handwritten,val,seen,nexe mups,Nexeumps,,5.1069
+P5337.jpg,trocr_base_handwritten,val,seen,napa,nopa,,3.9903
+P5338.jpg,trocr_base_handwritten,val,unseen,Macrobac,microof,,4.2104
+P5339.jpg,trocr_base_handwritten,val,seen,flamex,flammix,,4.372
+P5340.jpg,trocr_base_handwritten,val,unseen,Macrobac,microly,,4.2383
+P5341.jpg,trocr_base_handwritten,val,seen,nexe mups,Nexeumps,,5.5263
+P5342.jpg,trocr_base_handwritten,val,seen,esmax,esmex .,,4.613
+P5343.jpg,trocr_base_handwritten,val,seen,n-max,nimaxo,,3.8587
+P5344.jpg,trocr_base_handwritten,val,unseen,gavilac,gaville .,,3.9267
+P5345.jpg,trocr_base_handwritten,val,seen,esmax,e gonax,,3.9577
+P5346.jpg,trocr_base_handwritten,val,unseen,x-dol,x-dop,,3.7375
+P5347.jpg,trocr_base_handwritten,val,seen,napa,nopa,,2.8911
+P5348.jpg,trocr_base_handwritten,val,seen,nexe,nexse,,2.8563
+P5349.jpg,trocr_base_handwritten,val,seen,texit,texit .,,3.3251
+P5350.jpg,trocr_base_handwritten,val,seen,texit,texit .,,3.3106
+P5351.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,3.2831
+P5352.jpg,trocr_base_handwritten,val,unseen,docopa,docope,,3.131
+P5353.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,2.8722
+P5354.jpg,trocr_base_handwritten,val,unseen,ponsal,pusigal,,3.9327
+P5355.jpg,trocr_base_handwritten,val,seen,alafix,aliaific,,2.8552
+P5356.jpg,trocr_base_handwritten,val,seen,texit,tempt,,2.8141
+P5357.jpg,trocr_base_handwritten,val,seen,texit,next,,3.4814
+P5358.jpg,trocr_base_handwritten,val,unseen,ostocal,ostored,,3.729
+P5359.jpg,trocr_base_handwritten,val,seen,bilaxe,bilaxe .,,4.6001
+P5360.jpg,trocr_base_handwritten,val,seen,vonocab,vonoe ab,,3.7283
+P5361.jpg,trocr_base_handwritten,val,seen,flux,flux,,2.793
+P5362.jpg,trocr_base_handwritten,val,seen,nexe,nene,,3.7512
+P5363.jpg,trocr_base_handwritten,val,unseen,ratinol,ratinol,,4.8856
+P5364.jpg,trocr_base_handwritten,val,seen,filmet,filmet .,,5.4604
+P5365.jpg,trocr_base_handwritten,val,seen,don-a,dum-a,,7.3101
+P5366.jpg,trocr_base_handwritten,val,seen,ceevit,ceevil's,,5.4678
+P5367.jpg,trocr_base_handwritten,val,seen,torax,tomax .,,5.1452
+P5368.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,6.6808
+P5369.jpg,trocr_base_handwritten,val,seen,etorix,etorix .,,5.7531
+P5370.jpg,trocr_base_handwritten,val,seen,raditil,raditil,,4.8423
+P5371.jpg,trocr_base_handwritten,val,unseen,ossica,ossica,,4.6188
+P5372.jpg,trocr_base_handwritten,val,unseen,esohil,eschil,,4.0042
+P5373.jpg,trocr_base_handwritten,val,seen,nervion,nervion .,,4.0026
+P5374.jpg,trocr_base_handwritten,val,seen,bilaxe,bilaxe .,,3.3594
+P5375.jpg,trocr_base_handwritten,val,seen,flux,flux,,2.975
+P5376.jpg,trocr_base_handwritten,val,seen,nexe,nesie,,2.6919
+P5377.jpg,trocr_base_handwritten,val,seen,filmet,filmed .,,2.9343
+P5378.jpg,trocr_base_handwritten,val,seen,don-a,don-A,,2.9627
+P5379.jpg,trocr_base_handwritten,val,seen,torax,tomax .,,2.9551
+P5380.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,3.2879
+P5381.jpg,trocr_base_handwritten,val,seen,ceevit,ceevit .,,3.2313
+P5382.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,2.8522
+P5383.jpg,trocr_base_handwritten,val,seen,calboral,calboral,,3.1116
+P5384.jpg,trocr_base_handwritten,val,unseen,dextac,dextac,,3.3003
+P5385.jpg,trocr_base_handwritten,val,unseen,etorac,estorcac .,,3.297
+P5386.jpg,trocr_base_handwritten,val,seen,filmet,filmet .,,3.0007
+P5387.jpg,trocr_base_handwritten,val,seen,flux,filinx .,,2.8721
+P5388.jpg,trocr_base_handwritten,val,unseen,ratinol,ratinol,,3.7599
+P5389.jpg,trocr_base_handwritten,val,seen,napa,napa,,3.7723
+P5390.jpg,trocr_base_handwritten,val,seen,motigut,motigent,,3.7333
+P5391.jpg,trocr_base_handwritten,val,seen,nexe,nene,,3.6498
+P5392.jpg,trocr_base_handwritten,val,unseen,novotril,novotsui I,,5.0274
+P5393.jpg,trocr_base_handwritten,val,unseen,aneobex,sneobox,,4.5683
+P5394.jpg,trocr_base_handwritten,val,seen,flamyd,flanyal,,3.9118
+P5395.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin,,3.4923
+P5396.jpg,trocr_base_handwritten,val,seen,actilac,aetilae,,4.5246
+P5397.jpg,trocr_base_handwritten,val,unseen,maxdol,max dof,,3.9239
+P5398.jpg,trocr_base_handwritten,val,seen,esmax,essommond .,,4.422
+P5399.jpg,trocr_base_handwritten,val,unseen,maxdol,maxdrop,,3.3067
+P5400.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.4649
+P5401.jpg,trocr_base_handwritten,val,seen,axim,axim .,,5.1462
+P5402.jpg,trocr_base_handwritten,val,seen,phylopen,phylopen .,,4.8566
+P5403.jpg,trocr_base_handwritten,val,seen,nexe mups,maximum snups,,3.5884
+P5404.jpg,trocr_base_handwritten,val,seen,torax,torax .,,3.3056
+P5405.jpg,trocr_base_handwritten,val,seen,fixgut,fixquet .,,3.2708
+P5406.jpg,trocr_base_handwritten,val,seen,ceevit,cereist,,3.0303
+P5407.jpg,trocr_base_handwritten,val,unseen,relentus,relentus,,3.0839
+P5408.jpg,trocr_base_handwritten,val,unseen,revesf,reevesful,,2.9422
+P5409.jpg,trocr_base_handwritten,val,seen,clonapex,clonurex,,3.3231
+P5410.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin,,2.4841
+P5411.jpg,trocr_base_handwritten,val,seen,supp,supp .,,2.8838
+P5412.jpg,trocr_base_handwritten,val,seen,cefaclav,cefaclav .,,3.884
+P5413.jpg,trocr_base_handwritten,val,seen,phylopen,phylopen .,,5.0064
+P5414.jpg,trocr_base_handwritten,val,seen,emep,emep,,3.9006
+P5415.jpg,trocr_base_handwritten,val,seen,torax,torax .,,3.9637
+P5416.jpg,trocr_base_handwritten,val,seen,omidon,omidon,,3.6183
+P5417.jpg,trocr_base_handwritten,val,seen,ceevit,ceerit .,,5.635
+P5418.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.9326
+P5419.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex .,,5.5428
+P5420.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,4.4215
+P5421.jpg,trocr_base_handwritten,val,seen,afix,afix,,4.0208
+P5422.jpg,trocr_base_handwritten,val,seen,phylopen,phylopen .,,5.4666
+P5423.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.9113
+P5424.jpg,trocr_base_handwritten,val,seen,torax,torax .,,4.6236
+P5425.jpg,trocr_base_handwritten,val,seen,omidon,omidos,,4.9172
+P5426.jpg,trocr_base_handwritten,val,seen,xyflo,xyflo,,4.4286
+P5427.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.7312
+P5428.jpg,trocr_base_handwritten,val,seen,calboral,calbosal,,5.136
+P5429.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex .,,5.927
+P5430.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,4.8022
+P5431.jpg,trocr_base_handwritten,val,seen,cefotil plus,cefotil plus,,5.5157
+P5432.jpg,trocr_base_handwritten,val,seen,fluclox,flueclox,,5.2261
+P5433.jpg,trocr_base_handwritten,val,seen,remmo,rammo,,3.8881
+P5434.jpg,trocr_base_handwritten,val,seen,torax,torax .,,4.4047
+P5435.jpg,trocr_base_handwritten,val,unseen,apuldon,apulders .,,4.8374
+P5436.jpg,trocr_base_handwritten,val,seen,ceevit,ceenit .,,5.4885
+P5437.jpg,trocr_base_handwritten,val,seen,lactomore,lactamore .,,5.6337
+P5438.jpg,trocr_base_handwritten,val,seen,beklo,beklo,,3.9028
+P5439.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,5.3053
+P5440.jpg,trocr_base_handwritten,val,seen,voltalin,voltcelin .,,5.0978
+P5441.jpg,trocr_base_handwritten,val,seen,supp,supp .,,3.9413
+P5442.jpg,trocr_base_handwritten,val,seen,pronex,promex .,,4.6411
+P5443.jpg,trocr_base_handwritten,val,seen,torax,torax .,,4.5993
+P5444.jpg,trocr_base_handwritten,val,seen,fixgut,fixgent .,,4.7161
+P5445.jpg,trocr_base_handwritten,val,unseen,ratinol,ratinol,,4.5139
+P5446.jpg,trocr_base_handwritten,val,seen,lactomore,laetomore .,,5.4029
+P5447.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,5.0613
+P5448.jpg,trocr_base_handwritten,val,seen,voltalin,woltedish .,,6.1484
+P5449.jpg,trocr_base_handwritten,val,seen,supp,supp .,,4.1115
+P5450.jpg,trocr_base_handwritten,val,unseen,turboclav,tureboslav,,5.339
+P5451.jpg,trocr_base_handwritten,val,seen,phylopen,phylopen .,,6.1194
+P5452.jpg,trocr_base_handwritten,val,seen,nexe mups,wexe mups .,,6.8946
+P5453.jpg,trocr_base_handwritten,val,seen,torax,torax .,,4.6764
+P5454.jpg,trocr_base_handwritten,val,seen,omidon,omidom .,,5.2814
+P5455.jpg,trocr_base_handwritten,val,seen,ceevit,ceerit .,,5.0444
+P5456.jpg,trocr_base_handwritten,val,seen,calboral,camboral .,,5.1431
+P5457.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,5.3547
+P5458.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,5.286
+P5459.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,4.5135
+P5460.jpg,trocr_base_handwritten,val,seen,clavutil,clavutil,,5.4012
+P5461.jpg,trocr_base_handwritten,val,unseen,tarlica,parlica,,4.2597
+P5462.jpg,trocr_base_handwritten,val,seen,voxbone,voxbone .,,4.489
+P5463.jpg,trocr_base_handwritten,val,seen,myolax,myolax,,3.9552
+P5464.jpg,trocr_base_handwritten,val,seen,becobion,bccobion .,,6.8889
+P5465.jpg,trocr_base_handwritten,val,unseen,premac,prumae,,5.6858
+P5466.jpg,trocr_base_handwritten,val,unseen,methicap,methicap .,,9.8776
+P5467.jpg,trocr_base_handwritten,val,seen,febustat,febustat,,4.9562
+P5468.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,3.7567
+P5469.jpg,trocr_base_handwritten,val,seen,voxbone,voxbone .,,4.0991
+P5470.jpg,trocr_base_handwritten,val,unseen,miraba,microsaba,,3.4605
+P5471.jpg,trocr_base_handwritten,val,seen,neuro-b,newcomb,,2.877
+P5472.jpg,trocr_base_handwritten,val,seen,fixgut,fix cut,,3.2419
+P5473.jpg,trocr_base_handwritten,val,seen,fixgut,fixight,,2.8436
+P5474.jpg,trocr_base_handwritten,val,seen,moxibac,moxi Bac.,,3.7884
+P5475.jpg,trocr_base_handwritten,val,seen,napa one,napa one,,2.9587
+P5476.jpg,trocr_base_handwritten,val,seen,norium,nonium .,,3.4922
+P5477.jpg,trocr_base_handwritten,val,unseen,fixalrt,fexolust,,3.6253
+P5478.jpg,trocr_base_handwritten,val,seen,loba-g,Loba-Gr,,3.44
+P5479.jpg,trocr_base_handwritten,val,seen,nexe mups,NCXe Mups,,3.7585
+P5480.jpg,trocr_base_handwritten,val,seen,nintoin sr,nimtoin sk .,,4.4603
+P5481.jpg,trocr_base_handwritten,val,seen,nexe,nex-,,2.9698
+P5482.jpg,trocr_base_handwritten,val,seen,normens,normers .,,2.8964
+P5483.jpg,trocr_base_handwritten,val,unseen,femotol,femoto ),,3.6247
+P5484.jpg,trocr_base_handwritten,val,seen,hpr ds,HPRDS,,4.3733
+P5485.jpg,trocr_base_handwritten,val,unseen,femotol,femotoil,,6.5313
+P5486.jpg,trocr_base_handwritten,val,seen,nexe,pixie .,,5.2853
+P5487.jpg,trocr_base_handwritten,val,unseen,collagen-d,collagen-D,,4.4976
+P5488.jpg,trocr_base_handwritten,val,seen,microgest,micerseyest,,4.1351
+P5489.jpg,trocr_base_handwritten,val,seen,algin,align,,2.4817
+P5490.jpg,trocr_base_handwritten,val,unseen,femotol,femotoil,,3.6076
+P5491.jpg,trocr_base_handwritten,val,seen,nexe,pixie .,,4.971
+P5492.jpg,trocr_base_handwritten,val,seen,microgest,microsogest,,5.096
+P5493.jpg,trocr_base_handwritten,val,seen,algin,align,,2.4761
+P5494.jpg,trocr_base_handwritten,val,seen,nexe mups,were many,,2.7382
+P5495.jpg,trocr_base_handwritten,val,seen,finix,pinix,,2.751
+P5496.jpg,trocr_base_handwritten,val,seen,nexe,n exe,,3.3003
+P5497.jpg,trocr_base_handwritten,val,seen,nexe,nexie .,,3.7397
+P5498.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.0543
+P5499.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,2.8593
+P5500.jpg,trocr_base_handwritten,val,seen,texit,texit .,,3.3726
+P5501.jpg,trocr_base_handwritten,val,seen,alafix,acafix,,3.5615
+P5502.jpg,trocr_base_handwritten,val,seen,finix,finix .,,3.5254
+P5503.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,3.1456
+P5504.jpg,trocr_base_handwritten,val,seen,nexe,neke,,3.0281
+P5505.jpg,trocr_base_handwritten,val,seen,nexe,nex-,,3.4659
+P5506.jpg,trocr_base_handwritten,val,seen,nexe,nexe,,2.9339
+P5507.jpg,trocr_base_handwritten,val,seen,denvar,denvar,,2.6407
+P5508.jpg,trocr_base_handwritten,val,seen,flux,flux .,,3.4829
+P5509.jpg,trocr_base_handwritten,val,seen,nexe,nesie,,2.8167
+P5510.jpg,trocr_base_handwritten,val,seen,filmet,filmed,,2.9959
+P5511.jpg,trocr_base_handwritten,val,seen,napa one,Napa One,,3.2833
+P5512.jpg,trocr_base_handwritten,val,seen,fixgut,firegent,,2.829
+P5513.jpg,trocr_base_handwritten,val,seen,clonapex,clonapex,,3.6059
+P5514.jpg,trocr_base_handwritten,val,seen,ceevit,cequit .,,3.3509
+P5515.jpg,trocr_base_handwritten,val,seen,voltalin,voltalin .,,3.0358
+P5516.jpg,trocr_base_handwritten,val,seen,calboral,calboral,,3.9479
+P5517.jpg,trocr_base_handwritten,val,seen,diet,diet,,4.1202
+P5518.jpg,trocr_base_handwritten,val,unseen,liquid,liquid,,4.0497
+P5519.jpg,trocr_base_handwritten,val,unseen,axon,axum .,,5.1422
+P5520.jpg,trocr_base_handwritten,val,seen,flamyd,flammydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydaydayday,,20.0011
+P5521.jpg,trocr_base_handwritten,val,seen,nexe,neke,,2.7893
+P5522.jpg,trocr_base_handwritten,val,seen,torax,torax .,,3.1355
+P5523.jpg,trocr_base_handwritten,val,seen,omidon,omiden .,,3.1829
+P5524.jpg,trocr_base_handwritten,val,unseen,ratinol,retin of,,3.5977
+P5525.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,4.5763
+P5526.jpg,trocr_base_handwritten,val,seen,voltalin,voltulin .,,3.3373
+P5527.jpg,trocr_base_handwritten,val,seen,oricef,voice of,,2.8269
+P5528.jpg,trocr_base_handwritten,val,seen,diet,ddiet,,2.8526
+P5529.jpg,trocr_base_handwritten,val,unseen,liquid,liquid .,,3.8831
+P5530.jpg,trocr_base_handwritten,val,seen,emep,emep,,3.0548
+P5531.jpg,trocr_base_handwritten,val,seen,torax,torux .,,3.3282
+P5532.jpg,trocr_base_handwritten,val,seen,efodio,effodio,,3.1294
+P5533.jpg,trocr_base_handwritten,val,seen,lactomore,lactomore .,,4.1556
+P5534.jpg,trocr_base_handwritten,val,unseen,ratinol,rentinof,,3.0666
+P5535.jpg,trocr_base_handwritten,val,seen,voltalin,volterlin .,,3.6954
+P5536.jpg,trocr_base_handwritten,val,seen,supp,supp .,,2.543
+P5537.jpg,trocr_base_handwritten,val,seen,emep,ernep,,2.6831
+P5538.jpg,trocr_base_handwritten,val,seen,ligazid,ligazid .,,3.628
+P5539.jpg,trocr_base_handwritten,val,seen,torax,torkays,,3.18
+P5540.jpg,trocr_base_handwritten,val,seen,exium,exium .,,3.4496
+P5541.jpg,trocr_base_handwritten,val,seen,omidon,oppliedon,,3.018
+P5542.jpg,trocr_base_handwritten,val,seen,texit,texit .,,2.9705
+P5543.jpg,trocr_base_handwritten,val,seen,tofen,tofen .,,3.0357
+P5544.jpg,trocr_base_handwritten,val,seen,purisal,purrisal,,2.9963
+P5545.jpg,trocr_base_handwritten,val,unseen,artica,artica,,3.105
+P5546.jpg,trocr_base_handwritten,val,seen,texit,dext,,3.0523
+P5547.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,2.8088
+P5548.jpg,trocr_base_handwritten,val,seen,monfast,monfast,,3.1803
+P5549.jpg,trocr_base_handwritten,val,unseen,ponsal,physical,,2.7658
+P5550.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,3.4247
+P5551.jpg,trocr_base_handwritten,val,seen,texit,dexit .,,3.7019
+P5552.jpg,trocr_base_handwritten,val,seen,texit,texit .,,3.276
+P5553.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,3.4861
+P5554.jpg,trocr_base_handwritten,val,seen,texit,reuxist,,3.5193
+P5555.jpg,trocr_base_handwritten,val,seen,texit,Dexist,,2.9891
+P5556.jpg,trocr_base_handwritten,val,unseen,ansef,ansed,,2.7656
+P5557.jpg,trocr_base_handwritten,val,seen,texit,text,,2.6896
+P5558.jpg,trocr_base_handwritten,val,unseen,lytex,hytex,,3.0066
+P5559.jpg,trocr_base_handwritten,val,unseen,gasnil,against,,2.4348
+P5560.jpg,trocr_base_handwritten,val,seen,domin,domingon .,,3.7259
+P5561.jpg,trocr_base_handwritten,val,seen,texit,dexist,,3.23
+P5562.jpg,trocr_base_handwritten,val,seen,alafix,aladio,,3.212
+P5563.jpg,trocr_base_handwritten,val,unseen,ponsal,pumisal .,,3.7479
+P5564.jpg,trocr_base_handwritten,val,unseen,gasnil,sionfast,,3.2547
+P5565.jpg,trocr_base_handwritten,val,seen,domin,texit .,,3.2383
+P5566.jpg,trocr_base_handwritten,val,seen,texit,plany 1 .,,3.6668
+P5567.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,3.3605
+P5568.jpg,trocr_base_handwritten,val,unseen,ponsal,punisal,,3.4184
+P5569.jpg,trocr_base_handwritten,val,seen,texit,texgit,,3.0863
+P5570.jpg,trocr_base_handwritten,val,seen,alafix,alafix,,3.278
+P5571.jpg,trocr_base_handwritten,val,unseen,ponsal,pumisal,,3.8757
+P5572.jpg,trocr_base_handwritten,val,seen,monfast,morefast,,2.9773
+P5573.jpg,trocr_base_handwritten,val,seen,roclav,roceau .,,3.9212
+P5574.jpg,trocr_base_handwritten,val,seen,napa,klopa,,3.6934
+P5575.jpg,trocr_base_handwritten,val,seen,esmax,essumlaxton,,3.9602
+P5576.jpg,trocr_base_handwritten,val,seen,texit,taxif,,3.3438
+P5577.jpg,trocr_base_handwritten,val,seen,nexe,mexone,,3.2005
+P5578.jpg,trocr_base_handwritten,val,seen,nexe,nexie,,2.7167
