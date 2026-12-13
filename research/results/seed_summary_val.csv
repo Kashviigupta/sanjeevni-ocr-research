@@ -1,7 +1,4 @@
 group,split,slice,runs,n_words,exact_mean,exact_min,exact_max,cer_mean,cer_min,cer_max
-trocr_base_handwritten,val,all,1,446,0.4148,0.4148,0.4148,0.2474,0.2474,0.2474
-trocr_base_handwritten,val,seen,1,345,0.4551,0.4551,0.4551,0.234,0.234,0.234
-trocr_base_handwritten,val,unseen,1,101,0.2772,0.2772,0.2772,0.291,0.291,0.291
 trocr_ft,val,all,3,446,0.8184,0.8139,0.8206,0.0601,0.0554,0.0663
 trocr_ft,val,seen,3,345,0.9391,0.9275,0.9507,0.0202,0.0148,0.0276
 trocr_ft,val,unseen,3,101,0.4059,0.3762,0.4257,0.1899,0.1765,0.2012
