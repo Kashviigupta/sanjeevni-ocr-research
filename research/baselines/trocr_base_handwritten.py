@@ -22,6 +22,8 @@ def load():
             out = model.generate(pixels, max_new_tokens=32, output_scores=True,
                                  return_dict_in_generate=True)
         text = processor.batch_decode(out.sequences, skip_special_tokens=True)[0].strip()
-        conf = math.exp(float(out.sequences_scores[0])) if hasattr(out, "sequences_scores") else ""
+        # Greedy decoding gives no sequences_scores, so average the chosen tokens' log-probs.
+        logp = model.compute_transition_scores(out.sequences, out.scores, normalize_logits=True)[0]
+        conf = math.exp(float(logp.mean())) if logp.numel() else 0.0
         return (text, conf)
     return recognise
