@@ -1,0 +1,345 @@
+image_file,medicine,brand,strict,fuzzy,best_ratio
+mirage_000.png,NIVEOLI MDI,niveoli mdi,0,0,72.7
+mirage_000.png,LEVOLIN INHALER MDI,levolin inhaler mdi,0,0,62.1
+mirage_000.png,MONTAIR FX TAB,montair fx,0,0,66.7
+mirage_001.png,NEXITO 5MG TAB,nexito,0,0,83.3
+mirage_001.png,REJUNEX CD3 TAB,rejunex cd3,0,1,100.0
+mirage_002.png,CEPODEM XP 325MG TAB,cepodem xp,0,1,100.0
+mirage_002.png,DOLO TAB 650MG,dolo,1,1,100.0
+mirage_002.png,MONTAIR FX TAB,montair fx,0,0,66.7
+mirage_002.png,BETADINE GARGLE,betadine gargle,0,1,100.0
+mirage_003.png,ALLEGRA SYR,allegra syr,0,0,77.8
+mirage_003.png,AMBROLITE S SYP,ambrolite s,1,1,100.0
+mirage_003.png,AZITHRAL 200MG SYP,azithral,1,1,100.0
+mirage_003.png,LOOZ SYP,looz,1,1,100.0
+mirage_003.png,PEGURA PWD,pegura pwd,0,0,70.0
+mirage_003.png,ZINCOVIT SYP,zincovit,1,1,100.0
+mirage_003.png,OROFER XT SYP,orofer xt,1,1,100.0
+mirage_003.png,MONTAIR LC SYP,montair lc,0,1,90.0
+mirage_003.png,LEVOSALBUTAMOL NEB,levosalbutamol neb,0,0,77.8
+mirage_004.png,GLIMY TAB 4MG,glimy,0,0,80.0
+mirage_004.png,TELMA 40MG TAB,telma,0,0,80.0
+mirage_004.png,VOLIX 0.3MG TAB,volix,0,0,50.0
+mirage_004.png,JANUMET 50/1000MG TAB,janumet 50/1000mg,0,0,51.6
+mirage_004.png,LANTUS SOLOSTAR INJ,lantus solostar,0,0,80.0
+mirage_006.png,DEPURA,depura,0,0,83.3
+mirage_006.png,MONTEK 10MG TAB,montek,0,0,83.3
+mirage_008.png,HCQS 200MG TAB,hcqs,0,0,75.0
+mirage_008.png,FOLITRAX 15MG TAB,folitrax,1,1,100.0
+mirage_008.png,FOLVITE 5MG TAB,folvite,0,1,85.7
+mirage_008.png,RABLET-D TAB,rablet d,0,1,100.0
+mirage_008.png,D GAIN SACHET,d gain sachet,0,0,47.6
+mirage_008.png,WYSOLONE 5MG TAB,wysolone,1,1,100.0
+mirage_009.png,AZITHRAL TAB TAB 500MG,azithral,0,1,100.0
+mirage_009.png,SINAREST TAB TAB,sinarest,0,1,100.0
+mirage_009.png,COREX-DX SYR,corex dx syr,0,0,60.0
+mirage_009.png,NEUROBION FORTE TAB FILCOTAB,neurobion forte filcotab,0,1,100.0
+mirage_010.png,CROCIN DS SUSP,crocin ds,1,1,100.0
+mirage_010.png,MEFTAL P SYP,meftal p,1,1,100.0
+mirage_010.png,ALLEGRA SYR,allegra syr,0,1,100.0
+mirage_010.png,AMBROLITE-S SYR,ambrolite s syr,0,1,100.0
+mirage_010.png,NASIVION PAED N-DPS,nasivion paed n dps,0,1,88.9
+mirage_011.png,ALLEGRA SYR,allegra syr,0,0,77.8
+mirage_011.png,CANDID EAR-DPS,candid ear dps,0,0,74.1
+mirage_011.png,MONTAIR 4MG TAB,montair,1,1,100.0
+mirage_011.png,NASOCLEAR N-DPS,nasoclear n dps,0,0,62.1
+mirage_011.png,MEFTAL P SYP,meftal p,1,1,100.0
+mirage_011.png,ZINCONIA SYP,zinconia,1,1,100.0
+mirage_011.png,ENTEROGERMINA SUSP,enterogermina,1,1,100.0
+mirage_013.png,ASCORIL EXPT SYR,ascoril expt syr,0,0,66.7
+mirage_013.png,AUGMENTIN 325MG TAB,augmentin,0,0,66.7
+mirage_013.png,DYNAPAR INJ VIAL,dynapar vial,0,1,100.0
+mirage_014.png,ARACHITOL 6L INJ,arachitol,0,1,87.5
+mirage_014.png,NERVIDAY INJ,nerviday,0,0,80.0
+mirage_014.png,SUPRACAL OS TAB,supracal os,0,0,81.8
+mirage_014.png,HADJOD CAP,hadjod,0,0,72.7
+mirage_014.png,A TO Z TAB,a to z,0,0,66.7
+mirage_014.png,CARTIGEN FORTE TAB,cartigen forte,0,1,85.7
+mirage_014.png,UPRISE D3 60K CAP,uprise d3,0,0,77.8
+mirage_015.png,LAXOPEG 17 GM SACH,laxopeg sach,0,1,100.0
+mirage_015.png,BUDECORT 100 INHALER,budecort inhaler,1,1,100.0
+mirage_015.png,MONTAIR 4MG TAB,montair,1,1,100.0
+mirage_015.png,BEVON SYR,bevon syr,0,0,66.7
+mirage_018.png,BETADINE GARGLE,betadine gargle,0,0,47.6
+mirage_018.png,MONTAIR-LC TAB,montair lc,0,0,70.0
+mirage_018.png,AUGMENTIN 325MG TAB,augmentin,0,0,35.3
+mirage_019.png,ECOSPRIN TAB 75MG,ecosprin,1,1,100.0
+mirage_019.png,CLOPITAB 75MG TAB,clopitab,1,1,100.0
+mirage_019.png,TONACT TG 10MG TAB,tonact tg,0,1,88.9
+mirage_019.png,STARPRESS XL 25MG TAB,starpress xl,0,1,100.0
+mirage_019.png,IVABRAD TAB,ivabrad,1,1,100.0
+mirage_019.png,IMDUR 30MG TAB,imdur,0,0,80.0
+mirage_019.png,GEMER TAB,gemer,1,1,100.0
+mirage_019.png,RIVOTRIL 0.5MG TAB,rivotril,0,0,66.7
+mirage_021.png,NERVMAX CAP,nervmax,0,1,100.0
+mirage_021.png,SUPRACAL PRO TAB,supracal pro,0,1,100.0
+mirage_021.png,UPRISE D3 60K TAB,uprise d3,0,1,100.0
+mirage_021.png,PANTOCID-L CAP,pantocid l,0,1,100.0
+mirage_021.png,FLEXON -MR TAB,flexon mr,0,1,100.0
+mirage_022.png,CORDARONE 200MG TAB,cordarone,0,0,77.8
+mirage_022.png,ATARAX 25MG TAB,atarax,0,0,66.7
+mirage_022.png,OFLOX-OZ,oflox oz,0,0,62.5
+mirage_022.png,VSL #3 CAP,vsl #3,0,0,72.7
+mirage_022.png,ZEDOTT TAB,zedott,0,0,83.3
+mirage_022.png,BIO D3 MAX,bio d3 max,0,0,70.0
+mirage_022.png,DROTIN-M TAB,drotin m,0,1,87.5
+mirage_023.png,LINID 600MG TAB,linid,0,0,60.0
+mirage_023.png,VIZYLAC CAP,vizylac,0,1,100.0
+mirage_023.png,ZERODOL-P FC-TAB,zerodol p fc,0,1,100.0
+mirage_024.png,SAAZ DS TAB,saaz ds,0,0,57.1
+mirage_024.png,FOLITRAX 15MG TAB,folitrax,1,1,100.0
+mirage_024.png,FOLVITE 5MG TAB,folvite,1,1,100.0
+mirage_025.png,ALLEGRA 120MG TAB,allegra,1,1,100.0
+mirage_025.png,AMBROLITE S SYP,ambrolite s,1,1,100.0
+mirage_025.png,AZITHRAL 500MG TAB,azithral,1,1,100.0
+mirage_025.png,PEGURA PWD,pegura pwd,0,0,70.0
+mirage_026.png,PAN 40MG INJ,pan,1,1,100.0
+mirage_026.png,EMESET INJ,emeset,1,1,100.0
+mirage_026.png,PAN DSR CAP,pan dsr,0,1,85.7
+mirage_026.png,EMESET-MD TAB,emeset md,0,1,88.9
+mirage_026.png,ZITEN 20MG TAB,ziten,0,0,80.0
+mirage_026.png,GLYCOMET GP2 TAB,glycomet gp2,0,0,58.3
+mirage_026.png,COVERSYL 4MG TAB,coversyl,1,1,100.0
+mirage_026.png,ECOSPRIN-AV 75MG TAB,ecosprin av,0,0,80.0
+mirage_026.png,LONAZEP MD 0.5MG TAB,lonazep md,0,0,80.0
+mirage_026.png,ATEN 50MG TAB,aten,0,1,100.0
+mirage_027.png,CALPOL SUSP 250MG/5ML,calpol 250mg/5ml,0,0,83.9
+mirage_027.png,PIRITON-CS SYR,piriton cs syr,0,0,66.7
+mirage_028.png,VERTIN 16MG TAB,vertin,0,0,66.7
+mirage_028.png,ATORVAS 20MG TAB,atorvas,0,1,85.7
+mirage_028.png,EVION TAB,evion,0,0,75.0
+mirage_028.png,SILIGREEN TAB,siligreen,0,0,50.0
+mirage_028.png,CORUS CAP,corus,0,0,60.0
+mirage_028.png,DILZEM,dilzem,0,0,66.7
+mirage_028.png,ADCUMIN SYP,adcumin,0,1,85.7
+mirage_028.png,COENZYME Q10,coenzyme q10,0,0,80.0
+mirage_028.png,STOMULATE CAP,stomulate,0,1,88.9
+mirage_028.png,UVILAX SYP,uvilax,0,0,66.7
+mirage_028.png,CALBRIT TAB,calbrit,0,1,100.0
+mirage_029.png,NEXITO 10MG TAB,nexito,1,1,100.0
+mirage_029.png,LONAZEP-MD 0.25MG TAB,lonazep md,1,1,100.0
+mirage_029.png,BECOSULES-Z CAP,becosules z,0,0,72.7
+mirage_029.png,FAMOCID TAB 40MG,famocid,1,1,100.0
+mirage_029.png,NAXDOM TAB,naxdom,0,0,83.3
+mirage_030.png,REKOOL D TAB,rekool d,1,1,100.0
+mirage_030.png,ZINCOVIT SYP,zincovit,1,1,100.0
+mirage_031.png,CITRALKA LIQD,citralka liqd,0,1,100.0
+mirage_031.png,URISPAS TAB,urispas,0,0,66.7
+mirage_032.png,FOLITRAX 10MG TAB,folitrax,0,1,100.0
+mirage_032.png,FOLVITE 5MG TAB,folvite,0,1,100.0
+mirage_032.png,DEPOMEDROL 80MG INJ,depomedrol,0,1,100.0
+mirage_035.png,SOMPRAZ D CAP,sompraz d,0,0,57.1
+mirage_035.png,GAVISCON SYP,gaviscon,0,1,100.0
+mirage_035.png,UPRISE D3 60K TAB,uprise d3,0,0,82.4
+mirage_036.png,PREVA AS TAB,preva as,0,0,57.1
+mirage_036.png,OLVANCE AM TAB,olvance am,1,1,100.0
+mirage_036.png,TONACT 20MG TAB,tonact,0,0,83.3
+mirage_036.png,MEGA ALA TAB,mega ala,1,1,100.0
+mirage_036.png,PANTOCID 40MG EC-TAB,pantocid ec,0,0,81.8
+mirage_037.png,AUGMENTIN 325MG TAB,augmentin,0,0,62.5
+mirage_037.png,ZEDEX SYR,zedex syr,0,0,71.4
+mirage_037.png,WIKORYL TAB,wikoryl,0,0,42.9
+mirage_038.png,MAXGALIN M TAB,maxgalin m,0,0,66.7
+mirage_039.png,1 AL PLUS SUSCAP,al plus suscap,0,0,80.0
+mirage_039.png,1-AL AX CAP  3,al ax,0,0,50.0
+mirage_039.png,1- AL SYR  6,al syr,0,0,50.0
+mirage_041.png,AZEE 500MG TAB,azee,0,1,100.0
+mirage_041.png,MONTAIR FX TAB,montair fx,0,0,66.7
+mirage_041.png,DOLO TAB 650MG,dolo,1,1,100.0
+mirage_043.png,FEFOL Z CAP,fefol z,1,1,100.0
+mirage_043.png,ARGIPRIME PWD,argiprime pwd,0,0,81.8
+mirage_043.png,CLEXANE INJ,clexane,1,1,100.0
+mirage_043.png,THYROX 50MCG TAB,thyrox,1,1,100.0
+mirage_043.png,UPRISE D3 60K CAP,uprise d3,1,1,100.0
+mirage_043.png,NUTRIX WHEY PROTEIN PWD,nutrix whey protein pwd,0,1,90.5
+mirage_043.png,ASTYMIN M FORTE CAP,astymin m forte,1,1,100.0
+mirage_043.png,EVION 400MG CAP,evion,1,1,100.0
+mirage_043.png,SHELCAL-HD TAB,shelcal hd,1,1,100.0
+mirage_043.png,THREPTIN BISCUITS,threptin biscuits,1,1,100.0
+mirage_043.png,BETNESOL INJ,betnesol,0,1,87.5
+mirage_044.png,FOLVITE 5MG TAB,folvite,0,0,66.7
+mirage_044.png,VORICORT 200MG TAB,voricort,0,0,54.5
+mirage_044.png,NUTROLIN-B PLUS CAPS CAP,nutrolin b plus,0,0,58.3
+mirage_045.png,MONTAIR-LC TAB,montair lc,0,0,60.0
+mirage_045.png,AMNZOLE TAB  500,amnzole,0,0,42.9
+mirage_045.png,ASCORIL-LS EXP,ascoril ls exp,0,0,45.5
+mirage_045.png,MUCINAC TAB,mucinac,0,0,57.1
+mirage_046.png,PANTOCID-HP KIT,pantocid hp kit,1,1,100.0
+mirage_047.png,1ST RED TAB,red,0,0,50.0
+mirage_047.png,ZINASE-D TAB,zinase d,0,1,100.0
+mirage_048.png,TELMA-AM TAB,telma am,0,0,75.0
+mirage_048.png,LASIX TAB,lasix,1,1,100.0
+mirage_049.png,ESOTAB LS CAP,esotab ls,0,1,100.0
+mirage_049.png,ESOTAB 40MG TAB,esotab,0,1,100.0
+mirage_049.png,RANTAC TAB 300MG,rantac,0,0,83.3
+mirage_049.png,MUCAINE ORAL GEL,mucaine oral,0,1,100.0
+mirage_050.png,DEPOMEDROL INJ,depomedrol,0,0,80.0
+mirage_050.png,FOLITRAX TAB,folitrax,1,1,100.0
+mirage_050.png,FOLVITE 5MG TAB,folvite,0,1,100.0
+mirage_050.png,ALTRADAY CAP,altraday,0,1,87.5
+mirage_051.png,DYNAPRESS 0.4MG TAB,dynapress,0,1,100.0
+mirage_051.png,MONTAIR FX TAB,montair fx,0,0,70.0
+mirage_051.png,AMTAS 5MG TAB,amtas,0,1,100.0
+mirage_051.png,PANSEC TAB,pansec,1,1,100.0
+mirage_051.png,ZORYL M 1MG TAB,zoryl m,0,0,71.4
+mirage_051.png,FORACORT O-INH,foracort o inh,0,1,100.0
+mirage_051.png,MEGANEURON OD PLUS CAP,meganeuron plus,0,1,100.0
+mirage_052.png,SECNIL FORTE TAB,secnil forte,0,1,87.0
+mirage_053.png,ENDUROX 500MG TAB,endurox,0,1,85.7
+mirage_053.png,RABESAG DSR CAP,rabesag dsr,0,1,100.0
+mirage_053.png,LIDOCAM TAB,lidocam,0,1,100.0
+mirage_053.png,BETADINE GARGLE,betadine gargle,0,1,100.0
+mirage_053.png,MONTAIR FX TAB,montair fx,0,1,100.0
+mirage_053.png,ZINCOVIT SYP,zincovit,0,0,57.1
+mirage_054.png,TRYPTOMER TAB 10MG,tryptomer,0,1,88.9
+mirage_054.png,DULANE CAP 20MG,dulane,1,1,100.0
+mirage_054.png,PICOZY SYP,picozy,1,1,100.0
+mirage_054.png,SAFELAX SACH,safelax sach,0,1,91.7
+mirage_054.png,ANOBLISS CREAM,anobliss,1,1,100.0
+mirage_054.png,RIVOTRIL 0.5MG TAB,rivotril,1,1,100.0
+mirage_056.png,ACE-PROXYVON TAB,ace proxyvon,0,0,66.7
+mirage_056.png,VOLITRA GEL,volitra,0,0,54.5
+mirage_057.png,AUGMENTIN 625MG TAB,augmentin,1,1,100.0
+mirage_057.png,PREIMMUNE CAP,preimmune,0,0,77.8
+mirage_057.png,CITRALKA LIQD,citralka liqd,0,0,66.7
+mirage_058.png,CROCIN TAB,crocin,0,1,100.0
+mirage_058.png,CELIN TAB TAB,celin,1,1,100.0
+mirage_058.png,BIFILAC HP CAP,bifilac hp,0,0,58.8
+mirage_058.png,ONDEM TAB,ondem,0,0,80.0
+mirage_059.png,BUSCOPAN INJ,buscopan,0,1,87.5
+mirage_061.png,ECOSPRIN TAB 75MG,ecosprin,1,1,100.0
+mirage_061.png,UPRISE D3 60K CAP,uprise d3,1,1,100.0
+mirage_061.png,MAMA PROTINEX PWD,mama protinex pwd,0,1,86.7
+mirage_061.png,DOXINATE-OD EC-TAB,doxinate ec,0,0,81.8
+mirage_061.png,CANSOFT CL PESSARY,cansoft cl pessary,0,1,88.9
+mirage_061.png,NOVACEF 250MG TAB,novacef,1,1,100.0
+mirage_061.png,MEFTAL SPAS TAB,meftal spas,1,1,100.0
+mirage_061.png,PANTOP D CAP,pantop d,1,1,100.0
+mirage_061.png,AQSUSTEN 25MG INJ,aqsusten,1,1,100.0
+mirage_062.png,ECOSPRIN TAB 75MG,ecosprin,0,1,100.0
+mirage_062.png,CLOPITAB 75MG TAB,clopitab,1,1,100.0
+mirage_062.png,TONACT TG 10MG TAB,tonact tg,0,1,100.0
+mirage_062.png,STARPRESS XL 25MG TAB,starpress xl,1,1,100.0
+mirage_062.png,IVABRAD TAB,ivabrad,1,1,100.0
+mirage_062.png,THYROX 37.5MG TAB,thyrox,1,1,100.0
+mirage_062.png,GLUCONORM SR 500MG TAB,gluconorm,0,1,100.0
+mirage_063.png,OFLOX TZ TAB,oflox tz,0,1,100.0
+mirage_063.png,RABIUM TAB,rabium,1,1,100.0
+mirage_063.png,DROTIN-DS TAB,drotin ds,0,1,100.0
+mirage_064.png,PIRITON-CS SYR,piriton cs syr,0,0,52.2
+mirage_064.png,AMBRODIL-S SYR,ambrodil s syr,0,0,76.9
+mirage_064.png,TOBA EYE-DPS,toba eye dps,0,0,66.7
+mirage_065.png,ZINCOVIT SYP,zincovit,1,1,100.0
+mirage_065.png,PANTOCID 40MG TAB,pantocid,0,0,66.7
+mirage_065.png,EMESET 4MG TAB,emeset,0,0,54.5
+mirage_066.png,NEXITO 5MG TAB,nexito,1,1,100.0
+mirage_066.png,NEXITO 10MG TAB,nexito,1,1,100.0
+mirage_066.png,REJUNEX CD3 TAB,rejunex cd3,0,0,60.0
+mirage_067.png,MAXGALIN ER 75MG TAB,maxgalin,0,1,100.0
+mirage_067.png,DULOXETINE 20MG TAB,duloxetine,1,1,100.0
+mirage_067.png,REJUNEX CD3 TAB,rejunex cd3,1,1,100.0
+mirage_067.png,VOLINI GEL,volini,0,1,100.0
+mirage_068.png,TT INJ,tt,0,0,66.7
+mirage_068.png,MAHACEF-OZ TAB,mahacef oz,0,0,80.0
+mirage_068.png,GUTBILAC TAB,gutbilac,0,0,62.5
+mirage_068.png,VOMIS TAB 4MG,vomis,0,0,80.0
+mirage_068.png,SPASRINE TAB,spasrine,0,0,75.0
+mirage_068.png,ENERZAL PWD,enerzal pwd,0,0,54.5
+mirage_068.png,REDOTIL CAP,redotil,0,0,71.4
+mirage_070.png,GLYCIPHAGE SR-TAB 500MG,glyciphage,0,1,100.0
+mirage_071.png,BUDAMATE INHALER,budamate inhaler,0,0,52.6
+mirage_071.png,MONTAIR FX TAB,montair fx,0,0,57.1
+mirage_071.png,LEVOLIN INHALER MDI,levolin inhaler mdi,0,0,63.2
+mirage_072.png,RIFAGUT 400MG TAB,rifagut,0,1,100.0
+mirage_072.png,REKOOL-L TAB,rekool l,1,1,100.0
+mirage_072.png,ENZISPOR CAP,enzispor,1,1,100.0
+mirage_072.png,MEVA-C TAB,meva c,0,1,100.0
+mirage_073.png,GLYCOMET GP2 TAB,glycomet gp2,0,1,91.7
+mirage_073.png,JANUMET 50/500MG TAB,janumet 50/500mg,0,1,100.0
+mirage_073.png,VOLIX 0.3MG TAB,volix,0,0,80.0
+mirage_073.png,PROTHIADEN M TAB,prothiaden m,0,0,83.3
+mirage_073.png,SOMPRAZ D CAP,sompraz d,0,0,57.1
+mirage_073.png,MONTEK AB TAB,montek ab,0,1,88.9
+mirage_073.png,ALEX COUGH FORMULA SYR,alex cough formula syr,0,0,66.7
+mirage_073.png,T-BACT OINT,t bact,1,1,100.0
+mirage_073.png,CHYMORAL FORTE TAB,chymoral forte,0,1,88.9
+mirage_073.png,MOXIKIND CV 625MG TAB,moxikind cv,0,0,57.1
+mirage_075.png,1-AL AX CAP  3,al ax,0,0,44.4
+mirage_076.png,CALCIMAX TAB,calcimax,0,0,75.0
+mirage_076.png,LUMIA 60K TAB,lumia,0,0,80.0
+mirage_076.png,ALTRADAY CAP,altraday,0,1,87.5
+mirage_077.png,CEPODEM 200MG TAB,cepodem,0,1,92.3
+mirage_077.png,VALCIVIR 1000MG TAB,valcivir,0,0,75.0
+mirage_077.png,ALLEGRA TAB 120MG,allegra,1,1,100.0
+mirage_077.png,CROCIN 650MG TAB,crocin,0,0,66.7
+mirage_077.png,PANTOCID- 40MG TAB,pantocid,0,1,87.5
+mirage_077.png,DOMSTAL TAB 10MG,domstal,0,0,80.0
+mirage_078.png,FORGLYN R-CAP,forglyn r,0,0,77.8
+mirage_078.png,DUOLIN NEB,duolin neb,0,0,75.0
+mirage_078.png,AB PHYLLINE SR 200MG TAB,ab phylline,0,0,63.6
+mirage_079.png,ALLEGRA SYR,allegra syr,0,0,66.7
+mirage_080.png,LACTIFIBER,lactifiber,0,1,100.0
+mirage_080.png,NEOPRIDE TOTAL CAP,neopride total,0,1,100.0
+mirage_080.png,LOX 2 % JELLY,lox jelly,0,1,100.0
+mirage_081.png,R-CINEX CAP,r cinex,0,1,85.7
+mirage_081.png,BENADON 40MG TAB,benadon,1,1,100.0
+mirage_081.png,PANTOCID-L CAP,pantocid l,0,1,90.0
+mirage_082.png,LANTUS INJ,lantus,1,1,100.0
+mirage_082.png,TRAJENTA 5MG TAB,trajenta,0,0,66.7
+mirage_082.png,URIMAX 0.4MG CAP,urimax,0,0,83.3
+mirage_082.png,OLVANCE AM TAB,olvance am,0,1,90.0
+mirage_082.png,VOLIX 0.3MG TAB,volix,0,1,100.0
+mirage_082.png,NEXITO 10MG TAB,nexito,1,1,100.0
+mirage_082.png,MAXGALIN M TAB,maxgalin m,0,0,80.0
+mirage_082.png,DONEP 5MG TAB,donep,0,0,80.0
+mirage_082.png,PAN 40MG TAB,pan,0,0,66.7
+mirage_082.png,TRIGABANTIN TAB,trigabantin,0,0,72.7
+mirage_082.png,GLUCONORM G2 TAB,gluconorm g2,0,0,66.7
+mirage_083.png,EVION SG-CAP 400MG,evion sg,0,0,75.0
+mirage_083.png,PYRICONTIN CR-TAB,pyricontin,1,1,100.0
+mirage_083.png,NEUROBION FORTE TAB,neurobion forte,0,1,100.0
+mirage_083.png,UPRISE D3 60K TAB,uprise d3,0,1,100.0
+mirage_084.png,RIFAGUT 400MG TAB,rifagut,0,1,100.0
+mirage_084.png,NEOPRIDE TOTAL CAP,neopride total,0,1,100.0
+mirage_084.png,NORMAXIN TAB,normaxin,1,1,100.0
+mirage_085.png,ALUPECTIN DGL SUSP  100,alupectin dgl,0,0,54.5
+mirage_085.png,FLUCOS 150MG TAB,flucos,1,1,100.0
+mirage_085.png,CANDIDERMA PLUS CRM,candiderma plus crm,0,0,57.1
+mirage_086.png,NOVAMOX-LB CAP,novamox lb,1,1,100.0
+mirage_086.png,HIFENAC -P TAB,hifenac p,1,1,100.0
+mirage_086.png,3A DT TAB  40,dt,0,0,50.0
+mirage_087.png,AUGMENTIN 625MG TAB,augmentin,0,0,82.4
+mirage_087.png,PAN DSR CAP,pan dsr,0,0,71.4
+mirage_087.png,SIGNOFLAM TAB,signoflam,0,0,77.8
+mirage_088.png,VOVERAN GEL,voveran,0,0,71.4
+mirage_088.png,VERTIN 8MG TAB,vertin,0,0,83.3
+mirage_088.png,LUMIA 60K CAP,lumia,0,0,60.0
+mirage_088.png,GEMCAL CAP,gemcal,0,0,66.7
+mirage_088.png,GABAPIN NT TAB,gabapin nt,0,0,80.0
+mirage_089.png,DEPURA,depura,1,1,100.0
+mirage_090.png,1- AL TAB  5,al,0,1,100.0
+mirage_091.png,DROTIN-M TAB,drotin m,1,1,100.0
+mirage_091.png,RABIUM-DSR CAP,rabium dsr,0,0,84.2
+mirage_091.png,MONTAIR FX TAB,montair fx,0,0,84.2
+mirage_091.png,DLOZY TAB,dlozy,0,0,57.1
+mirage_092.png,ECOSPRIN AV TAB,ecosprin av,1,1,100.0
+mirage_092.png,DONEP 10MG TAB,donep,0,0,60.0
+mirage_092.png,VERTIN 16MG TAB,vertin,1,1,100.0
+mirage_093.png,ETOSHINE 90MG TAB,etoshine,1,1,100.0
+mirage_093.png,PANTOCID TAB,pantocid,1,1,100.0
+mirage_093.png,REJUNEX CD3 TAB,rejunex cd3,1,1,100.0
+mirage_094.png,2-PEN LB CAP  15,pen lb,0,0,40.0
+mirage_094.png,CIPLOX D EYE/EAR DPS,ciplox d eye/ear dps,0,1,100.0
+mirage_095.png,CABERGOLINE TAB,cabergoline,1,1,100.0
+mirage_095.png,THYRONORM 62.5MCG TAB,thyronorm,0,0,55.6
+mirage_095.png,SHELCAL 500MG TAB,shelcal,0,1,85.7
+mirage_095.png,LUPI D3 60K CAP,lupi d3,0,0,71.4
+mirage_096.png,D GAIN SACHET,d gain sachet,0,0,66.7
+mirage_096.png,LYCOMERV CAP,lycomerv,0,1,93.3
+mirage_097.png,1-AL AX CAP  3,al ax,0,0,60.0
+mirage_097.png,1 AL AX CAP,al ax,0,0,60.0
+mirage_098.png,RANTAC SYP,rantac,0,1,100.0
+mirage_098.png,AUGMENTIN DDS SYP,augmentin dds,0,1,100.0
+mirage_098.png,VENTORLIN SYR,ventorlin syr,0,1,100.0
+mirage_098.png,LEVOLIN NEB,levolin neb,0,0,58.8
+mirage_098.png,CROCIN SUSP,crocin,0,1,100.0
