@@ -1,84 +1,68 @@
 ﻿import csv
-import random
 import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "RxHandBD"
 OUTPUT = ROOT / "paddleocr_rec"
+SPLITS = ROOT.parent / "splits" / "rxhandbd_splits.csv"
 
-SEED = 42
-VAL_RATIO = 0.10
+EXPECTED = {
+    "train": 4017,
+    "val": 446,
+    "test": 1114,
+}
 
-random.seed(SEED)
-
-
-def read_dataset(csv_path, image_dir):
-    samples = []
-
-    with open(csv_path, "r", encoding="utf-8-sig", newline="") as f:
-        reader = csv.DictReader(f)
-
-        for row in reader:
-            filename = row["Images"].strip()
-            text = row["Text"].strip()
-            image_path = image_dir / filename
-
-            if not image_path.is_file():
-                raise FileNotFoundError(f"Missing image: {image_path}")
-
-            if not text:
-                raise ValueError(f"Empty transcription: {filename}")
-
-            if "\t" in text or "\n" in text or "\r" in text:
-                raise ValueError(f"Invalid transcription characters: {filename}")
-
-            samples.append((image_path, filename, text))
-
-    return samples
-
-
-def prepare_split(samples, split_name):
-    image_output = OUTPUT / split_name
-    image_output.mkdir(parents=True, exist_ok=True)
-
-    label_path = OUTPUT / f"{split_name}.txt"
-
-    with open(label_path, "w", encoding="utf-8", newline="\n") as f:
-        for source_path, filename, text in samples:
-            destination = image_output / filename
-
-            shutil.copy2(source_path, destination)
-
-            relative_path = f"{split_name}/{filename}"
-            f.write(f"{relative_path}\t{text}\n")
-
-    print(f"{split_name}: {len(samples)} samples")
-
-
-train_samples = read_dataset(
-    SOURCE / "Train_Label.csv",
-    SOURCE / "Train_Set"
-)
-
-test_samples = read_dataset(
-    SOURCE / "Test_Labels.csv",
-    SOURCE / "Test_Set"
-)
-
-random.shuffle(train_samples)
-
-val_count = max(1, round(len(train_samples) * VAL_RATIO))
-
-val_samples = train_samples[:val_count]
-training_samples = train_samples[val_count:]
+with open(SPLITS, encoding="utf-8-sig", newline="") as f:
+    rows = list(csv.DictReader(f))
 
 OUTPUT.mkdir(parents=True, exist_ok=True)
 
-prepare_split(training_samples, "train")
-prepare_split(val_samples, "val")
-prepare_split(test_samples, "test")
+# Remove only previously generated PaddleOCR dataset copies.
+for split in EXPECTED:
+    folder = OUTPUT / split
+    if folder.exists():
+        shutil.rmtree(folder)
 
-print("\nDataset preparation completed.")
+counts = {split: 0 for split in EXPECTED}
+
+for row in rows:
+    split = row["split"].strip().lower()
+    filename = row["image_id"].strip()
+    label = row["label_norm"].strip()
+
+    if split not in EXPECTED:
+        raise ValueError(f"Unknown split: {split}")
+
+    if not label:
+        continue
+
+    if any(c in label for c in "\t\r\n"):
+        raise ValueError(f"Invalid label: {filename}")
+
+    source = SOURCE / row["image_subdir"] / filename
+
+    if not source.is_file():
+        raise FileNotFoundError(f"Missing image: {source}")
+
+    image_folder = OUTPUT / split
+    image_folder.mkdir(parents=True, exist_ok=True)
+
+    shutil.copy2(source, image_folder / filename)
+
+    with open(OUTPUT / f"{split}.txt", "a", encoding="utf-8", newline="\n") as f:
+        f.write(f"{split}/{filename}\t{label}\n")
+
+    counts[split] += 1
+
+print("\nPrepared dataset:")
+for split, count in counts.items():
+    print(f"{split}: {count}")
+
+if counts != EXPECTED:
+    raise RuntimeError(
+        f"Unexpected split counts. Expected {EXPECTED}, got {counts}"
+    )
+
+print("\nSUCCESS: Shared split reproduced exactly.")
 print(f"Output: {OUTPUT}")
-print(f"Total: {len(training_samples) + len(val_samples) + len(test_samples)}")
