@@ -15,3 +15,12 @@ Thumbs.db
 
 .venv_paddleocr/
 paddle_output/
+# Local PaddleOCR clone and generated artifacts
+/PaddleOCR/
+/research/datasets/paddleocr_rec/
+/research/paddleocr/output/
+/research/paddleocr/pretrained_models/
+
+# Local analysis scripts
+/compare_val.py
+/error_analysis.py
