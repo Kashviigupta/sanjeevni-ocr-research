@@ -5,13 +5,13 @@
   epoch_num: 15
   log_smooth_window: 20
   print_batch_step: 10
-  save_model_dir: ./output/rxhandbd_en_mobile_ft1
+  save_model_dir: ./output/rxhandbd_en_mobile_ft1_shared
   save_epoch_step: 10
   eval_batch_step:
   - 0
   - 500
   cal_metric_during_train: true
-  pretrained_model: ./output/rxhandbd_en_mobile/best_accuracy
+  pretrained_model: ./output/rxhandbd_en_mobile_shared/best_accuracy
   checkpoints: null
   save_inference_dir: null
   use_visualdl: false

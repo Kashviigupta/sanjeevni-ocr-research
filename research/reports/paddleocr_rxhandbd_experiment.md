@@ -1,4 +1,4 @@
-\# PaddleOCR Fine-Tuning on RxHandBD
+﻿\# PaddleOCR Fine-Tuning on RxHandBD
 
 
 
@@ -72,7 +72,7 @@ The test split was kept separate from training and validation.
 
 \- Epochs: 30
 
-\- Input shape: 3 × 48 × 320
+\- Input shape: 3 Ã— 48 Ã— 320
 
 \- Device: NVIDIA GPU
 
@@ -134,7 +134,7 @@ All preprocessing experiments used the existing exported model. No additional tr
 
 
 
-\### 5.1 CLAHE — clipLimit 2.0
+\### 5.1 CLAHE â€” clipLimit 2.0
 
 
 
@@ -186,7 +186,7 @@ CLAHE produced a small validation improvement, but also introduced regressions.
 
 
 
-\### 5.3 CLAHE — clipLimit 1.5
+\### 5.3 CLAHE â€” clipLimit 1.5
 
 
 
@@ -268,11 +268,11 @@ The custom batch-inference comparison reported:
 
 \- 139 of 751 incorrect predictions had confidence scores of at least 0.90.
 
-\- Shorter words (1–5 characters) had higher observed accuracy than words of 6–10 characters.
+\- Shorter words (1â€“5 characters) had higher observed accuracy than words of 6â€“10 characters.
 
 
 
-These results suggest that confidence scores should not be treated as reliable indicators of correctness.
+These results suggest that confidence scores should not be treated as reliable indicators of correctness. Character substitution, insertion and deletion counts were estimated using Python's SequenceMatcher; these alignments are approximate and are not guaranteed to represent the minimum-edit-distance alignment.
 
 
 
@@ -339,4 +339,86 @@ The current model should be treated as an experimental OCR component requiring f
 \*\*Experiment status:\*\* Training, official evaluation, export, inference smoke test and preprocessing comparisons completed.  
 
 \*\*Next stage:\*\* Reproducible documentation, error investigation and safe inference integration.
+
+
+## 10. Follow-up fine-tuning experiments
+
+After the shared PaddleOCR checkpoint was established, two additional fine-tuning experiments were conducted using the same committed RxHandBD train/validation split.
+
+Both experiments used the prepared shared-split dataset. Neither used the test split for training or validation.
+
+### 10.1 Corrected FT1
+
+- Starting checkpoint: custom shared PaddleOCR checkpoint (`rxhandbd_en_mobile_shared/best_accuracy`)
+- Learning rate: 0.0001
+- Epochs: 15
+- Best checkpoint: `rxhandbd_en_mobile_ft1_shared/best_accuracy`
+- Best validation epoch: 1
+
+| Metric | Result |
+|---|---:|
+| Validation accuracy | 52.25% |
+| Normalized edit distance | 87.35% |
+
+FT1 improved validation accuracy by approximately 0.90 percentage points compared with the shared checkpoint.
+
+### 10.2 Corrected FT2
+
+FT2 continued fine-tuning from the best FT1 checkpoint.
+
+- Starting checkpoint: `rxhandbd_en_mobile_ft1_shared/best_accuracy`
+- Learning rate: 0.00005
+- Epochs: 20
+- Best checkpoint: `rxhandbd_en_mobile_ft2_shared/best_accuracy`
+- Best validation epoch: 11
+
+| Metric | Result |
+|---|---:|
+| Validation accuracy | 52.48% |
+| Normalized edit distance | 87.21% |
+
+FT2 achieved the highest validation accuracy among these three custom checkpoints. Its improvement over FT1 was small, approximately 0.23 percentage points. Its normalized edit distance was slightly lower than FT1.
+
+### 10.3 Validation comparison
+
+| Experiment | Best validation accuracy | Normalized edit distance | Best epoch |
+|---|---:|---:|---:|
+| Shared checkpoint | 51.35% | 87.14% | 21 |
+| Corrected FT1 | 52.25% | 87.35% | 1 |
+| Corrected FT2 | 52.48% | 87.21% | 11 |
+
+FT2 is the current candidate based on validation accuracy alone. The differences are modest and should not be interpreted as proof of a substantial improvement.
+
+**Test-set status:** The previously reported official test result of 32.28% belongs to the shared checkpoint. Corrected FT1 and FT2 have not been assigned new test results in this report. Their test performance must not be inferred from validation metrics.
+
+### 10.4 Historical experiment distinction
+
+An earlier FT1 experiment was conducted before the shared-split setup was corrected. Its checkpoint and results are retained as historical experiments, but they are not included in the corrected comparison above.
+
+The corrected experiments use separate output directories (`rxhandbd_en_mobile_ft1_shared` and `rxhandbd_en_mobile_ft2_shared`) to preserve the earlier artifacts.
+
+## 11. Experiment attribution and provenance
+
+The initial shared dataset split, evaluation framework, and original off-the-shelf PaddleOCR baseline were contributed by Kashvi.
+
+The subsequent custom PaddleOCR fine-tuning experiments documented here were conducted as subsequent custom fine-tuning work by the project contributor:
+
+- Training the custom shared-split PaddleOCR checkpoint from the official pretrained model.
+- Preparing and running the corrected FT1 experiment.
+- Running FT2 from the corrected FT1 best checkpoint.
+- Comparing the resulting validation metrics.
+
+This distinction is important: the original baseline and evaluation framework are not being claimed as newly created work in the fine-tuning experiments.
+
+## 12. Updated conclusion
+
+The corrected fine-tuning experiments increased validation accuracy from 51.35% for the shared checkpoint to 52.48% for FT2. However, the improvement is small, and the corrected FT1 and FT2 checkpoints do not yet have reported held-out test results.
+
+The earlier shared-checkpoint test accuracy of 32.28% demonstrates a substantial validation-to-test gap. It remains inappropriate to claim that FT1 or FT2 improves test performance without a properly controlled final evaluation.
+
+The model remains experimental. It must not independently confirm medicine names, recommend medication, or be used for autonomous prescription interpretation. Uncertain OCR outputs require human verification.
+
+---
+
+**Updated experiment status:** Shared checkpoint training and evaluation, corrected FT1 and FT2 training, preprocessing comparisons, and initial error analysis completed. Corrected FT1/FT2 held-out test evaluation remains unreported.
 

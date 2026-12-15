@@ -23,6 +23,7 @@ for split in EXPECTED:
     folder = OUTPUT / split
     if folder.exists():
         shutil.rmtree(folder)
+    (OUTPUT / f"{split}.txt").unlink(missing_ok=True)
 
 counts = {split: 0 for split in EXPECTED}
 
