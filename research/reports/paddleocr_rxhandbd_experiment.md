@@ -422,3 +422,24 @@ The model remains experimental. It must not independently confirm medicine names
 
 **Updated experiment status:** Shared checkpoint training and evaluation, corrected FT1 and FT2 training, preprocessing comparisons, and initial error analysis completed. Corrected FT1/FT2 held-out test evaluation remains unreported.
 
+
+## 13. Comparison with the off-the-shelf PaddleOCR baseline
+
+The off-the-shelf PaddleOCR baseline (Kashvi, `paddleocr_rec`) was re-scored from `research/results/paddleocr_rec__val.csv` and `paddleocr_rec__test.csv` using PaddleOCR's own accuracy rule (lowercase, spaces ignored), so that it is comparable with the fine-tuned numbers above. The one test word with an empty normalised label is excluded, as in the PaddleOCR label files.
+
+| Model | Validation accuracy (446) | Test accuracy (1,114) |
+|---|---:|---:|
+| Off-the-shelf PaddleOCR baseline | 51.79% | 37.52% |
+| Fine-tuned, shared checkpoint | 51.35% | 32.28% |
+| Fine-tuned, corrected FT1 | 52.25% | not evaluated |
+| Fine-tuned, corrected FT2 | 52.48% | not evaluated |
+
+Under the shared scorer's own rule (edge punctuation also stripped), the baseline scores 53.14% on validation and 37.79% on test.
+
+**Finding.** Fine-tuning on RxHandBD did not beat the off-the-shelf model. On validation the fine-tuned models are about level with the baseline (within 1 point). On the held-out test set the fine-tuned shared checkpoint is about 5 points below the baseline (32.28% against 37.52%). An unpaired comparison gives roughly 2.6 standard errors, which is probably a real difference but is not established until both models are compared on the same words.
+
+**Caveats.**
+- The two systems are not identical. The baseline runs text detection followed by recognition, and the pretrained model it loads depends on the installed `paddleocr` version. The fine-tuned model is the PP-OCRv5 mobile recognition model only.
+- The 32.28% comes from PaddleOCR's evaluation script, not the shared scorer, and belongs to the shared checkpoint only. FT1 and FT2 have no test results.
+- The fine-tuned models have not yet been scored with the shared scorer, so they are not in the shared results table.
+- The held-out test set was also used to compare preprocessing methods (Section 5), so it is not an untouched test set for this model.
